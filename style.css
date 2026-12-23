@@ -29,6 +29,23 @@ aside{text-align:center;align-self:start;position:sticky;top:34px}
 .portrait .musician{object-position:center 12%}
 .portrait img+img{transform:rotateY(180deg)}
 @media (prefers-reduced-motion:no-preference){
+  /* Home ↔ Music in browsers with cross-document view transitions */
+  @view-transition{navigation:auto}
+  :root{--enter:-14px;--turn:-90deg}
+  :root:has(#music){--enter:14px;--turn:90deg}
+  .portrait{view-transition-name:portrait}
+  main{view-transition-name:content}
+  .identity p{view-transition-name:role}
+  ::view-transition-old(portrait),::view-transition-new(portrait){mix-blend-mode:normal}
+  ::view-transition-old(portrait){animation:flip-out 190ms ease-in both}
+  ::view-transition-new(portrait){animation:flip-in 300ms 190ms cubic-bezier(.2,.7,.25,1) both}
+  ::view-transition-old(content),::view-transition-old(role){animation:content-out 180ms ease-in both}
+  ::view-transition-new(content),::view-transition-new(role){animation:content-in 360ms 180ms cubic-bezier(.2,.7,.25,1) both}
+  @keyframes flip-out{to{transform:perspective(850px) rotateY(var(--turn))}}
+  @keyframes flip-in{from{transform:perspective(850px) rotateY(calc(-1*var(--turn)))}}
+  @keyframes content-out{to{opacity:0;transform:translateX(calc(-1*var(--enter)))}}
+  @keyframes content-in{from{opacity:0;transform:translateX(var(--enter))}}
+  /* Fallback driven by theme.js */
   body{--slide:-14px;--start-angle:130deg;--exit-angle:50deg}
   body:has(#music){--slide:14px;--start-angle:-130deg;--exit-angle:-50deg}
   .flip-profile .portrait{animation:turn-profile 460ms cubic-bezier(.25,.55,.28,1) backwards}
@@ -238,7 +255,7 @@ article:target .title-text{background:var(--highlight)}
 @media(prefers-reduced-motion:no-preference){
   .leaving .identity p{animation:page-out 175ms ease-in forwards}
   .flip-profile .identity p{animation:page-in 320ms 100ms backwards}
-  .flip-profile .slide{animation:glissando 1.15s .35s ease-in-out}
+  .flip-profile .slide,.arrived .slide{animation:glissando 1.15s .35s ease-in-out}
   .slide{transition:transform .32s ease-in-out}
   .instrument:hover .slide{transform:translateX(22px)}
   @keyframes glissando{30%,75%{transform:translateX(22px)}55%{transform:translateX(7px)}}

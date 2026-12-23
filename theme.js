@@ -1,5 +1,47 @@
 const root = document.documentElement;
-// Carry the flip across a single Home ↔ Music navigation, including local previews.
+const page = /music\.html$/.test(location.pathname) ? 'music' : 'home';
+// Browsers with cross-document view transitions keep the old page on screen until the
+// new one is ready and animate between them (see style.css). Others use the classes below.
+const nativeSwap = 'CSSViewTransitionRule' in window;
+window.addEventListener('pageswap', event => {
+  root.classList.remove('arrived');
+  if (event.viewTransition) try { sessionStorage.setItem('leftPage', page); } catch {}
+});
+window.addEventListener('pagereveal', event => {
+  if (!event.viewTransition) return;
+  let from;
+  try {
+    from = sessionStorage.getItem('leftPage');
+    sessionStorage.removeItem('leftPage');
+  } catch {}
+  if (from === page) {
+    event.viewTransition.ready.catch(() => {});
+    event.viewTransition.skipTransition();
+  } else root.classList.add('arrived');
+});
+// Fetch the other page and its first screen of images ahead of the click, so the swap never waits on the network.
+const warmed = new Map();
+function warm(href) {
+  const url = href.split('#')[0];
+  if (location.protocol === 'file:') return Promise.resolve();
+  const last = warmed.get(url);
+  if (last && Date.now() - last.time < 10000) return last.ready;
+  const ready = fetch(url).then(response => response.text()).then(html => {
+    if (last) return;
+    const images = new DOMParser().parseFromString(html, 'text/html').querySelectorAll('main img');
+    for (const image of [...images].slice(0, 6)) new Image().src = new URL(image.getAttribute('src'), url);
+  }).catch(() => {});
+  warmed.set(url, { time: Date.now(), ready });
+  return ready;
+}
+const swapLink = target => target.closest?.('header a[href="music.html"], header a[href="index.html"]');
+for (const type of ['pointerover', 'focusin', 'touchstart']) {
+  document.addEventListener(type, event => {
+    const link = swapLink(event.target);
+    if (link) warm(link.href);
+  }, { passive: true });
+}
+// Fallback: carry the flip across a single Home ↔ Music navigation.
 try {
   const target = sessionStorage.getItem('portraitTarget');
   sessionStorage.removeItem('portraitTarget');
@@ -13,14 +55,16 @@ window.addEventListener('pageshow', event => {
   }
 });
 document.addEventListener('click', async event => {
-  const link = event.target.closest('header a[href="music.html"], header a[href="index.html"]');
-  if (!link || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const link = swapLink(event.target);
+  if (!link || nativeSwap || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
   if (link.getAttribute('href') === document.querySelector('nav [aria-current]').getAttribute('href')) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.getAnimations) return;
   if (leaving) return event.preventDefault();
   try { sessionStorage.setItem('portraitTarget', link.href); } catch { return; }
   event.preventDefault();
   leaving = true;
+  // Start leaving only once the next page is cached, so the exit runs straight into the entrance.
+  await Promise.race([warm(link.href), new Promise(resolve => setTimeout(resolve, 400))]);
   root.classList.add('leaving');
   const exit = document.querySelector('main').getAnimations().find(a => a.animationName === 'page-out');
   if (exit) await exit.finished.catch(() => {});
@@ -66,6 +110,9 @@ function setupName(brand) {
 }
 document.addEventListener('DOMContentLoaded', () => {
   setTheme();
+  if (!navigator.connection?.saveData) {
+    (window.requestIdleCallback || setTimeout)(() => warm(page === 'music' ? 'index.html' : 'music.html'));
+  }
   setupName(document.querySelector('.brand'));
   document.querySelector('.theme').addEventListener('click', () => {
     choice = root.dataset.theme === 'dark' ? 'light' : 'dark';
