@@ -190,7 +190,7 @@ article div:has(.method) > :is(.venue,.topics){visibility:hidden}
 .partner[src$="kcb.png"]{padding:11px}
 .honors img{object-fit:contain;flex:none;align-self:center}
 .honors li>div{flex:1}
-[data-theme=dark] .honors img:not([src$="lgai.png"]){filter:brightness(0) invert(.93)}
+[data-theme=dark] .honors img{filter:brightness(0) invert(.93)}
 
 /* Programs */
 .concert{margin:0;padding:0}
