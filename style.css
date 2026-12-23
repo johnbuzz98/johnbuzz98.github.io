@@ -1,0 +1,72 @@
+@font-face{font-family:Body;src:url(assets/PretendardVariable.subset.91.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Title;src:url(assets/serif.woff2);font-weight:200 900;font-display:swap}
+:root{--blue:#2056c4;--ink:#142139;--muted:#546176;--line:1px solid #dce3ec}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.55 Body,Arial,sans-serif;overflow-x:clip}
+.wrap{width:min(1032px,89%);margin:auto}
+a,summary{color:var(--blue);text-decoration:none;font-weight:550;cursor:pointer}
+a:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+header{border-bottom:var(--line)}
+header .wrap,nav,.brand,.cv,.social,.social a,.heading,footer,.links{display:flex;align-items:center}
+header .wrap{height:80px;gap:35px}
+.brand{gap:11px;margin-right:auto;font-size:21px;font-weight:700;letter-spacing:-.6px}
+.brand,nav a,.social a{color:var(--ink)}
+nav{gap:33px;font-size:15px}
+nav a:hover,.social a:hover{color:var(--blue)}
+svg{width:19px;height:19px}
+.cv{gap:7px;border:1px solid #b4c8ef;padding:6px 15px;border-radius:8px;font-size:15px}
+.cv:hover{background:#edf4ff;text-decoration:none}
+.cv svg{width:16px}
+section{border-bottom:var(--line);padding:43px 0;scroll-margin-top:10px}
+.bio{position:relative;padding:74px 0 78px}
+.portrait{position:absolute;right:4%;top:50%;transform:translateY(-50%);width:25%}
+.portrait:before{content:'';position:absolute;inset:-20% max(-70%,min(-9vw,calc(475px - 50vw))) -20% -70%;background:center/100% auto no-repeat url(assets/wave.svg);mask-image:linear-gradient(90deg,transparent 4%,#000 34%,#000 71%,transparent);z-index:-1;opacity:.68}
+.portrait img{width:100%;height:auto;display:block;border-radius:20px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Title,Georgia,serif;font-weight:540;line-height:1.15;letter-spacing:-.045em}
+h1{font-size:clamp(52px,5.3vw,74px);margin-bottom:22px}
+h1 span{display:inline-block;vertical-align:middle;font:500 22px Body,sans-serif;letter-spacing:0;color:var(--muted);margin-left:5px}
+.intro{max-width:61%;font-size:18px;line-height:1.6;letter-spacing:-.012em}
+p{color:#39475c}
+strong{color:var(--ink);font-weight:650}
+p+p{margin-top:14px}
+.social{gap:25px;flex-wrap:wrap;margin-top:26px;font-size:15px}
+.social a{gap:7px}
+h2{font-size:38px}
+.heading,footer{justify-content:space-between}
+small,.authors{color:var(--muted);font-size:14px}
+article,.row{display:grid;grid-template-columns:23% 1fr;gap:4%;padding:28px 0}
+article+article,.row+.row,details,.concert{border-top:var(--line)}
+.figure{width:100%;border-radius:10px;align-self:center}
+.venue{display:inline-block;font-size:13px;line-height:1.6;font-weight:650;padding:2px 9px;background:#edf3ff;color:#174fb9;border-radius:5px;margin-bottom:8px}
+h3{font-size:21px;letter-spacing:-.025em;line-height:1.3;font-weight:650}
+article p,.row p{margin-top:6px;font-size:15.5px}
+.authors strong{text-decoration:underline;text-underline-offset:3px}
+.links{gap:20px;margin-top:11px;font-size:14px}
+summary{padding:15px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';float:right;font-size:22px;line-height:1}
+details[open]>summary:after{content:'−'}
+details article{display:block;padding:18px 0}
+.row>div:first-child{font-weight:650;color:var(--blue)}
+.row small{display:block;font-weight:400}
+.row:last-child{padding-bottom:0}
+#music>p{max-width:710px;margin:16px 0 25px}
+.concert summary{color:var(--ink);font-size:15px}
+.concert summary small{display:inline-block;width:18%;font-variant-numeric:tabular-nums}
+.concert em{color:#97491b;margin-left:10px}
+ul{padding:0 0 0 18%;list-style:none;margin:0 0 20px;color:#39475c}
+li{margin:7px 0}
+li small{margin-left:9px}
+footer{padding:32px 0;font-size:15px}
+@media(max-width:960px){.portrait:before{right:-7vw}.social{gap:14px}.portrait{right:2%;width:28%}.intro{font-size:17px}nav{gap:20px}}
+@media(max-width:760px){
+ .portrait:before{right:-5vw}header .wrap{height:auto;flex-wrap:wrap;gap:12px;padding:15px 0 12px}nav{order:3;width:100%;justify-content:space-between;font-size:14px;gap:5px}
+ .bio{padding:36px 0}.portrait{right:0;top:30px;transform:none;width:95px}.portrait img{border-radius:12px}
+ h1{font-size:clamp(30px,8.8vw,46px);min-height:96px;display:flex;flex-direction:column;justify-content:center;gap:6px}h1 span{font-size:17px;margin:0}
+ .intro{max-width:none}.social{display:grid;grid-template-columns:auto 1fr;column-gap:28px;margin-top:20px}.social a{min-height:30px}
+ section{padding:32px 0}h2{font-size:31px}.heading small{font-size:12px}
+ article,.row{display:block;padding:22px 0}.figure{width:min(100%,320px);display:block;margin-bottom:18px}
+ h3{font-size:19px}.row small{float:right}.row h3{margin-top:8px}.concert summary small{display:block;width:auto}.concert summary:after{position:absolute;right:0;top:18px}.concert summary{position:relative;padding-right:24px}ul{padding:0}.concert em{display:block;margin:0}
+}
