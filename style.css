@@ -161,8 +161,10 @@ nav{margin-left:auto}
 .honors small{white-space:nowrap}
 
 /* Keep artwork transparent on both surfaces. */
-[data-theme=dark] :is(.partner,img[src$="snu.png"],img[src$="kuo.png"],img[src$="kowoo.png"],img[src$="aou.svg"]){filter:brightness(0) invert(.93)}
-[data-theme=dark] img[src$="ku.png"]{filter:brightness(1.28)}
+[data-theme=dark] :is(.partner,img[src$="snu.png"],img[src$="kuo.png"],img[src$="kowoo.png"],img[src$="aou.svg"],img[src$="once.svg"],img[src$="ku-white.png"]){filter:brightness(0) invert(.93)}
+/* Logos that need separate artwork per theme. */
+.for-dark,[data-theme=dark] .for-light{display:none}
+[data-theme=dark] .for-dark{display:block}
 .paper-title{padding-left:30px;position:relative}
 .symbol{position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:5px}
 .venue,.composer{color:var(--blue);background:var(--highlight)}
@@ -188,7 +190,7 @@ article div:has(.method) > :is(.venue,.topics){visibility:hidden}
 .partner[src$="kcb.png"]{padding:11px}
 .honors img{object-fit:contain;flex:none;align-self:center}
 .honors li>div{flex:1}
-[data-theme=dark] .honors img:not([src$="ku.png"]):not([src$="lgai.png"]){filter:brightness(0) invert(.93)}
+[data-theme=dark] .honors img:not([src$="lgai.png"]){filter:brightness(0) invert(.93)}
 
 /* Programs */
 .concert{margin:0;padding:0}
