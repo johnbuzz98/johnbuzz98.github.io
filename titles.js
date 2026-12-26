@@ -160,6 +160,12 @@ function illustrate(title) {
     const p = i / Math.max(1, words.length - 1);
     const sign = i % 2 ? -1 : 1;
     switch (mode) {
+      case 'transfer': {
+        // One shared correction realigns differently rotated inputs.
+        run(word, [still, {transform: 'rotate(' + sign * 6 + 'deg)', color: ink},
+          {transform: move(0, 0), color: blue}, still], p * 350, 1250);
+        break;
+      }
       case 'diffuse': {
         // Two correlated oscillations decay at different rates along the title.
         const frames = Array.from({length: 31}, (_, n) => {

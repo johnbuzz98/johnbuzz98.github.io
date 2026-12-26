@@ -63,6 +63,7 @@
 <section class="news">
   <h2>Recent news</h2>
   <ul>
+    <li><time datetime="2026-12">Dec 2026</time><span>Our new preprint <a href="#wsp4vla">WSP4VLA</a> explores how weight edits transfer across robot tasks.</span></li>
     <li><time datetime="2026-12">Dec 2026</time><span>Our paper <a href="#dssd">DSSD</a> was accepted at <strong>ICLR 2027</strong>.</span></li>
     <li><time datetime="2026-11">Nov 2026</time><span>Our work on <a href="#zsas">zero-shot anomaly segmentation</a> was accepted by <strong>IEEE T-ASE</strong>.</span></li>
     <li><time datetime="2026-11">Nov 2026</time><span>We released <a href="#decisionad">DecisionAD</a>, a training-free method for detecting and explaining visual anomalies.</span></li>
@@ -108,15 +109,6 @@
     </div>
   </article>
 
-  <article data-cite="jeong2024nice">
-    <div><span class="venue">CVPR Workshops · 2024</span> <span class="topics"><span>Vision–Language</span><span>Caption Ranking</span></span>
-      <h4 class="paper-title rank"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e6f6ed;color:#187251" fill="#58bd91"><path d="M17 21H69V59H37L23 71V59H17Z" fill="currentColor"/><path d="M28 34H58M28 45H46" stroke="white" stroke-width="5"/><circle cx="65" cy="62" r="19"/><path d="M55 62L62 69L75 55" stroke="white" fill="none" stroke-width="5"/></svg><span class="title-text">Caption Re-ranking Evaluation Using Ensembled CLIP and Consensus Scores</span></h4>
-      <p class="authors">Kiyoon Jeong*, <strong>Woojun Lee*</strong>, Woongchan Nam, Minjeong Ma, Pilsung Kang<sup>†</sup></p>
-      <p class="tldr"><strong>TL;DR</strong> ECO ranks captions by combining image–text alignment with agreement among candidate captions.</p>
-      <div class="links"><a href="https://arxiv.org/abs/2405.01028">Paper ↗</a><a href="https://github.com/DSBA-Lab/ECO">Code ↗</a></div>
-    </div>
-  </article>
-
   <article data-cite="kim2025robustmixgen">
     <div><span class="venue">Neurocomputing · 2025</span> <span class="topics"><span>Vision–Language</span><span>Data Augmentation</span></span>
       <h4 class="paper-title mix"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#f8e9f3;color:#ab4179" fill="#e08abb"><rect x="17" y="18" width="46" height="46" rx="10" fill="currentColor"/><rect x="37" y="37" width="46" height="46" rx="10"/><path d="M37 64V47Q37 37 47 37H63V54Q63 64 53 64Z" fill="white"/></svg><span class="title-text">RobustMixGen: Data Augmentation for Enhancing Robustness of Visual-Language Models in the Presence of Distribution Shift</span></h4>
@@ -126,12 +118,22 @@
     </div>
   </article>
 
+  <article data-cite="jeong2024nice">
+    <div><span class="venue">CVPR Workshops · 2024</span> <span class="topics"><span>Vision–Language</span><span>Caption Ranking</span></span>
+      <h4 class="paper-title rank"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e6f6ed;color:#187251" fill="#58bd91"><path d="M17 21H69V59H37L23 71V59H17Z" fill="currentColor"/><path d="M28 34H58M28 45H46" stroke="white" stroke-width="5"/><circle cx="65" cy="62" r="19"/><path d="M55 62L62 69L75 55" stroke="white" fill="none" stroke-width="5"/></svg><span class="title-text">Caption Re-ranking Evaluation Using Ensembled CLIP and Consensus Scores</span></h4>
+      <p class="authors">Kiyoon Jeong*, <strong>Woojun Lee*</strong>, Woongchan Nam, Minjeong Ma, Pilsung Kang<sup>†</sup></p>
+      <p class="tldr"><strong>TL;DR</strong> ECO ranks captions by combining image–text alignment with agreement among candidate captions.</p>
+      <div class="links"><a href="https://arxiv.org/abs/2405.01028">Paper ↗</a><a href="https://github.com/DSBA-Lab/ECO">Code ↗</a></div>
+    </div>
+  </article>
+
   <h3 class="publication-group">Preprints &amp; manuscripts under review</h3>
-  <article data-cite="nam2026realsynth">
-    <div><span class="venue">Information Sciences · Under review</span> <span class="topics"><span>3D Anomaly Detection</span><span>Anomaly Synthesis</span></span>
-      <h4 class="paper-title synth"><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24" fill="none" style="background:#162c49"><path d="M2 9 12 4 22 9 12 14Z" fill="#7ae0db"/><path d="M2 9v6l10 5 10-5V9l-10 5Z" fill="#318599"/><path d="M12 14v6l10-5V9Z" fill="#27627b"/><path d="M3 13q4 2 6 1t3-4q1-3 3 0t6 3" stroke="white" stroke-width="1.5"/><ellipse cx="12" cy="8" rx="3.6" ry="2.5" fill="#ff8653"/></svg><span class="title-text">RealSynth: A Realistic Anomaly Synthesis Strategy in 3D Anomaly Detection</span></h4>
-      <p class="authors">Woongchan Nam*, <strong>Woojun Lee*</strong>, Pilsung Kang<sup>†</sup></p>
-      <p class="tldr"><strong>TL;DR</strong> RealSynth trains 3D detectors to locate defects by blending patches from similar RGB images and deforming the depth surface in the same regions.</p>
+  <article id="wsp4vla" data-cite="kim2026wsp4vla">
+    <div><span class="venue">Preprint · 2026</span> <span class="topics"><span>Vision–Language–Action</span><span>Robot Learning</span></span>
+      <h4 class="paper-title transfer"><svg class="symbol" aria-hidden="true" viewBox="0 0 32 32" style="background:#daf5ec;color:#116a60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M16 3v6M6 9h20v5H6zM8 14v7l4 3m12-10v7l-4 3"/><rect x="12" y="18" width="8" height="10" rx="1" fill="#ffbd49" stroke-width="1.5"/></svg><span class="title-text">WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models</span></h4>
+      <p class="authors">Hankyeol Kim, Jinwoo Park, <strong>Woojun Lee</strong>, Jaeik Park, Pilsung Kang<sup>†</sup></p>
+      <p class="tldr"><strong>TL;DR</strong> A shared weight update improved robot performance on tasks held out from calibration in seven of eight settings with altered images, but hurt performance on clean images in three of those seven.</p>
+      <div class="links"><a href="https://arxiv.org/abs/2612.41035">Paper ↗</a><a href="https://dsba-lab.github.io/WSP4VLA/">Project ↗</a><a href="https://github.com/DSBA-Lab/WSP4VLA">Code ↗</a></div>
     </div>
   </article>
 
@@ -150,6 +152,14 @@
       <p class="authors">Jungi Lee, Jaekyuk Heo, <strong>Woojun Lee</strong>, Jungkwon Kim, Pilsung Kang<sup>†</sup></p>
       <p class="tldr"><strong>TL;DR</strong> NoBa computes batch statistics from normal samples alone so oversampled anomalies don’t skew normalization.</p>
 
+    </div>
+  </article>
+
+  <article data-cite="nam2026realsynth">
+    <div><span class="venue">Information Sciences · Under review</span> <span class="topics"><span>3D Anomaly Detection</span><span>Anomaly Synthesis</span></span>
+      <h4 class="paper-title synth"><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24" fill="none" style="background:#162c49"><path d="M2 9 12 4 22 9 12 14Z" fill="#7ae0db"/><path d="M2 9v6l10 5 10-5V9l-10 5Z" fill="#318599"/><path d="M12 14v6l10-5V9Z" fill="#27627b"/><path d="M3 13q4 2 6 1t3-4q1-3 3 0t6 3" stroke="white" stroke-width="1.5"/><ellipse cx="12" cy="8" rx="3.6" ry="2.5" fill="#ff8653"/></svg><span class="title-text">RealSynth: A Realistic Anomaly Synthesis Strategy in 3D Anomaly Detection</span></h4>
+      <p class="authors">Woongchan Nam*, <strong>Woojun Lee*</strong>, Pilsung Kang<sup>†</sup></p>
+      <p class="tldr"><strong>TL;DR</strong> RealSynth trains 3D detectors to locate defects by blending patches from similar RGB images and deforming the depth surface in the same regions.</p>
     </div>
   </article>
 </section>

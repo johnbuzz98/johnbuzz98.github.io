@@ -1,5 +1,7 @@
 (() => {
   const records = {
+    kim2026wsp4vla: {type: 'misc', year: 2026, archivePrefix: 'arXiv', primaryClass: 'cs.RO',
+      eprint: '2612.41035', url: 'https://arxiv.org/abs/2612.41035'},
     lee2027dssd: {type: 'inproceedings', year: 2027,
       booktitle: 'International Conference on Learning Representations', url: 'https://arxiv.org/abs/2611.06652'},
     son2026zsas: {type: 'article', year: 2026,

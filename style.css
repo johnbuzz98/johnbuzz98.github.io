@@ -7,7 +7,8 @@ body{background:var(--bg);margin:0;color:var(--ink);font:16px/1.55 Body,Arial,sa
 a,summary{color:var(--blue);text-decoration:none;font-weight:550;cursor:pointer}
 a:hover,summary:hover{text-decoration:underline;text-underline-offset:4px}
 :focus-visible{outline:3px solid var(--blue);outline-offset:4px}
-header{border-bottom:var(--line)}
+html{--header-height:72px;scroll-padding-top:var(--header-height)}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:var(--line)}
 header .wrap,nav,.cv,.social a,.heading,.links,.education li{display:flex;align-items:center}
 header .wrap,.heading,.education li{justify-content:space-between}
 .brand,.name,h1,h2{font-family:Title,Georgia,serif;font-weight:600;letter-spacing:-.035em;color:var(--ink)}
@@ -23,7 +24,7 @@ body:has(section:target) nav [aria-current]{color:var(--body);border-color:trans
 
 svg{width:17px;height:17px;flex:none}
 .layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:7%;padding-top:50px}
-aside{text-align:center;align-self:start;position:sticky;top:34px}
+aside{text-align:center;align-self:start;position:sticky;top:calc(var(--header-height) + 34px)}
 .portrait{display:inline-grid;width:195px;aspect-ratio:1;transform-style:preserve-3d}
 .portrait img{grid-area:1/1;width:100%;height:100%;min-width:0;min-height:0;border-radius:50%;object-fit:cover;object-position:center 26%;backface-visibility:hidden}
 .portrait .musician{object-position:center 12%}
@@ -117,6 +118,7 @@ details[open]>summary:after{content:'−'}
 footer{text-align:right;padding:25px 0;border-top:var(--line);margin-top:32px;font-size:14px}
 @media(max-width:960px){.layout{grid-template-columns:210px minmax(0,1fr);gap:5%}nav{gap:21px}}
 @media(max-width:760px){
+ html{--header-height:96px}
  header .wrap{display:block;padding-top:12px}nav{justify-content:space-between;gap:4px;font-size:14px}nav a{padding:10px 0}
  .layout{display:block;padding-top:28px}
  aside{position:static;display:grid;grid-template-columns:30% 1fr;gap:16px;align-items:center;text-align:left;border-bottom:var(--line);padding-bottom:18px;margin-bottom:24px}
