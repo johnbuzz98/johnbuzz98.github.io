@@ -17,10 +17,11 @@ header .wrap,.heading,.education li{justify-content:space-between}
 .brand[data-typed]{color:transparent}
 .brand[data-typed]::after{content:attr(data-typed);position:absolute;left:0;top:0;white-space:pre;color:var(--ink)}
 .brand.typing::after{padding-right:2px;border-right:2px solid var(--blue);line-height:1;top:50%;transform:translateY(-50%)}
-nav{gap:32px}
+nav{gap:32px;position:relative}
 nav a{color:var(--body);padding:22px 0;border-bottom:2px solid transparent}
-nav [aria-current],body:has(#publications:target) nav a[href="#publications"],body:has(#projects:target) nav a[href="#projects"]{color:var(--blue);border-color:currentColor}
-body:has(section:target) nav [aria-current]{color:var(--body);border-color:transparent}
+nav [aria-current]{color:var(--blue);border-color:currentColor}
+nav:has(.nav-marker) [aria-current]{border-color:transparent}
+.nav-marker{position:absolute;bottom:0;left:0;height:2px;background:var(--blue);pointer-events:none}
 
 svg{width:17px;height:17px;flex:none}
 .layout{display:grid;grid-template-columns:245px minmax(0,1fr);gap:7%;padding-top:50px}
@@ -129,6 +130,7 @@ footer{text-align:right;padding:25px 0;border-top:var(--line);margin-top:32px;fo
 
  .row h3{margin-top:6px}.education li{font-size:15px}.education small{font-size:13px}
 }
+@media(max-width:390px){nav{font-size:clamp(11px,3.4vw,13px);gap:2px}}
 @media(max-width:370px){.cv svg{display:none}.name span{display:block}.social{gap:4px 9px;font-size:13px}}
 @media(max-height:580px){aside{position:static}}
 

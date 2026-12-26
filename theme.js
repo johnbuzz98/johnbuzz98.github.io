@@ -57,7 +57,7 @@ window.addEventListener('pageshow', event => {
 document.addEventListener('click', async event => {
   const link = swapLink(event.target);
   if (!link || nativeSwap || event.defaultPrevented || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-  if (link.getAttribute('href') === document.querySelector('nav [aria-current]').getAttribute('href')) return;
+  if (link.pathname === location.pathname || (page === 'home' && link.pathname.endsWith('/index.html'))) return;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches || !Element.prototype.getAnimations) return;
   if (leaving) return event.preventDefault();
   try { sessionStorage.setItem('portraitTarget', link.href); } catch { return; }
@@ -108,7 +108,64 @@ function setupName(brand) {
   for (const event of ['pointerenter','pointerleave','focus','blur']) brand.addEventListener(event, update);
   motion.addEventListener('change', update);
 }
+function trackSections() {
+  const nav = document.querySelector('header nav');
+  const links = [...nav.querySelectorAll(':scope > a[href^="#"]')];
+  const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+  links.unshift(nav.querySelector('[aria-current]'));
+  const marker = document.createElement('span');
+  marker.className = 'nav-marker';
+  nav.append(marker);
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let current = links[0];
+  let frame;
+
+  function update() {
+    frame = null;
+    const snap = parseFloat(getComputedStyle(root).scrollPaddingTop) +
+      parseFloat(getComputedStyle(sections[0]).scrollMarginTop);
+    const range = Math.min(180, innerHeight * .25);
+    const remaining = root.scrollHeight - innerHeight - scrollY;
+    let index = 0, progress = 0;
+    for (const section of sections) {
+      // The final heading may not reach the header on a tall screen.
+      let distance = section.getBoundingClientRect().top - snap;
+      if (section === sections.at(-1)) distance = Math.min(distance, remaining);
+      if (distance > 1) {
+        progress = Math.max(0, 1 - distance / range);
+        break;
+      }
+      index++;
+    }
+    const active = links[index + Math.round(progress)];
+    if (reduced.matches) progress = Math.round(progress);
+    const from = links[index], to = links[index + 1] || from;
+    const mix = (a,b) => (a + (b-a) * progress) + 'px';
+    const x = mix(from.offsetLeft, to.offsetLeft);
+    const width = mix(from.offsetWidth, to.offsetWidth);
+    if (current !== active) {
+      current.removeAttribute('aria-current');
+      active.setAttribute('aria-current', active.hash ? 'location' : 'page');
+      current = active;
+    }
+    marker.style.transform = 'translateX(' + x + ')';
+    marker.style.width = width;
+  }
+  function schedule() {
+    if (!frame) frame = requestAnimationFrame(update);
+  }
+  window.addEventListener('scroll', schedule, {passive:true});
+  window.addEventListener('resize', schedule);
+  window.addEventListener('pageshow', schedule);
+  reduced.addEventListener('change', schedule);
+  const observer = new ResizeObserver(schedule);
+  observer.observe(nav);
+  observer.observe(document.querySelector('main'));
+  update();
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+  if (page === 'home') trackSections();
   setTheme();
   if (!navigator.connection?.saveData) {
     (window.requestIdleCallback || setTimeout)(() => warm(page === 'music' ? 'index.html' : 'music.html'));
