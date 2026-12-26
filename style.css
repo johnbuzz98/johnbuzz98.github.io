@@ -179,6 +179,8 @@ nav{margin-left:auto}
 article div:has(.method) > :is(.venue,.topics){visibility:hidden}
 .motion .method{position:absolute;inset:0;overflow:visible;color:var(--blue);font:650 13px Body,Arial,sans-serif;letter-spacing:0}
 .motion{--fault:#b93617;--mask:#f872432e}
+.transfer .motion{--policy:#08776a}
+[data-theme=dark] .transfer .motion{--policy:#73e2cc}
 .synth .motion{--surface:#08777a}
 [data-theme=dark] .synth .motion{--surface:#7ae0db}
 .synth .motion b{display:inline-block;font-weight:inherit}

@@ -7,7 +7,7 @@ const still = {transform: move(0, 0), color: ink, background: clear, opacity: 1}
 
 // Draw in title coordinates, including the space occupied by the topic badges.
 function drawMethod(mode, layer, words, samples, mean, sigma, run) {
-  if (!['detect','segment','recall','normalize','synth'].includes(mode)) return;
+  if (!['detect','segment','recall','normalize','synth','transfer'].includes(mode)) return;
   function shape(parent, tag, attrs, label) {
     const node = document.createElementNS('http://www.w3.org/2000/svg',tag);
     for (const [key,value] of Object.entries(attrs)) node.setAttribute(key,value);
@@ -21,12 +21,49 @@ function drawMethod(mode, layer, words, samples, mean, sigma, run) {
   const center = w => w.offsetLeft + w.offsetWidth/2;
   const fault = 'var(--fault)';
   const fade = [{opacity:0},{opacity:1,offset:.12},{opacity:1,offset:.88},{opacity:0}];
-  run(svg,fade,0,2450);
+  if (mode === 'transfer') {
+    run(svg,[{opacity:0},{opacity:1,offset:.08},{opacity:1,offset:.91},{opacity:0}],0,3500,'linear');
+  } else run(svg,fade,0,2450);
   function travel(node,dx,dy,start,end) {
     run(node,[{transform:move(0,0),opacity:0},{opacity:1,offset:.15},
       {transform:move(dx,dy),opacity:1,offset:.88},{transform:move(dx,dy),opacity:0}],start,end-start);
   }
-  if (mode === 'synth') {
+  if (mode === 'transfer') {
+    // Use the badge row for the visual projection edit and the robot action.
+    const strip = shape(svg,'g',{transform:'scale(' + Math.min(1,layer.clientWidth/318) + ')'});
+    const line = (d,attrs={}) => shape(strip,'path',{d,...attrs});
+    const text = (x,value) => shape(strip,'text',{x,y:-14,fill:ink,stroke:'none'},value);
+    const teal = 'var(--policy)';
+    line('M8 -24l-6 6 6 6m14 -12 6 6-6 6m-5 -15-5 18',{stroke:teal});
+    text(36,'W += ΔW');
+    line('M110 -29h-4v22h4m21 0h4v-22h-4');
+    for (let i=0;i<9;i++) {
+      const cell = shape(strip,'rect',{x:111+i%3*7,y:-27+Math.floor(i/3)*7,width:5,height:5,rx:1,stroke:'none',fill:blue});
+      const alpha = [0.25,0.8,0.4,0.65,0.25,0.5,0.9,0.4,0.25][i];
+      run(cell,[{opacity:alpha},{opacity:1,fill:'#f6a41d'},{opacity:1.2-alpha,fill:teal}],270+i%3*165,490);
+    }
+    const signal = line('M142 -18h17m-5 -5 5 5-5 5',{pathLength:1,'stroke-dasharray':1});
+    run(signal,[{strokeDashoffset:1},{strokeDashoffset:0}],850,320);
+    const command = shape(strip,'g',{});
+    shape(command,'path',{d:'M173 -30h74q5 0 5 5v13q0 5-5 5h-74q-5 0-5-5v-13q0-5 5-5Z',fill:'var(--chip)',stroke:'none'});
+    command.append(text(174,'Pick up cube'));
+    run(command,[{opacity:0},{opacity:1}],950,300);
+    const target = line('M263 -20v-4h5m10 0h5v4m0 11v4h-5m-10 0h-5v-4',{stroke:teal});
+    run(target,[{opacity:0},{opacity:1},{opacity:1},{opacity:0}],1120,720);
+    const block = shape(strip,'rect',{x:267,y:-20,width:12,height:12,rx:2,fill:'#ffbd49',stroke:'#bd7411','stroke-width':1});
+    const grip = shape(strip,'g',{stroke:teal,'stroke-width':2.3});
+    shape(grip,'path',{d:'M273 -39v11m-11 0h22'});
+    for(const side of [-1,1]) {
+      const jaw = shape(grip,'path',{d:'M'+(273+side*11)+' -28v9l'+(-side*2)+' 2'});
+      run(jaw,[{transform:move(0,0)},{transform:move(-side*2,0)}],1920,220);
+    }
+    run(grip,[{transform:move(31,0)},{transform:move(0,0)},{transform:move(0,6)}],1320,600);
+    // The payload follows the closed gripper on the lift and transfer.
+    const carry = [{transform:move(0,0)},{transform:move(0,-7)},{transform:move(30,-7)}];
+    const carriage = shape(strip,'g',{});
+    carriage.append(grip,block);
+    run(carriage,carry,2160,840);
+  } else if (mode === 'synth') {
     // The same two regions acquire a texture patch and a change in depth.
     label(30,'RGB');
     label(147,'Depth');
@@ -145,8 +182,8 @@ function illustrate(title) {
   }
   title.append(layer);
   const animations = [];
-  function run(node, frames, delay = 0, duration = 1250) {
-    animations.push(node.animate(frames, {duration, delay, fill: 'both', easing: 'ease-in-out'}));
+  function run(node, frames, delay = 0, duration = 1250, easing = 'ease-in-out') {
+    animations.push(node.animate(frames, {duration, delay, fill: 'both', easing}));
   }
   const copy = node => layer.appendChild(node.cloneNode(true));
   const mode = title.classList[1];
@@ -161,9 +198,12 @@ function illustrate(title) {
     const sign = i % 2 ? -1 : 1;
     switch (mode) {
       case 'transfer': {
-        // One shared correction realigns differently rotated inputs.
-        run(word, [still, {transform: 'rotate(' + sign * 6 + 'deg)', color: ink},
-          {transform: move(0, 0), color: blue}, still], p * 350, 1250);
+        if (['in','for','Models'].includes(word.textContent)) break;
+        const action = /Vision|Language|Action/.test(word.textContent);
+        const edit = /Weight|Space|Programming/.test(word.textContent);
+        const start = edit ? 240 : action ? 1280 : 2050;
+        run(word,[still,{color:edit ? blue : 'var(--policy)',background:'var(--highlight)',
+          transform:move(0,action ? -2 : 0)},still],start+p*420,960);
         break;
       }
       case 'diffuse': {
