@@ -1,0 +1,34 @@
+[
+  {
+    "month": "2026-12",
+    "html": "Our new preprint <a href=\"#wsp4vla\">WSP4VLA</a> explores how weight edits transfer across robot tasks."
+  },
+  {
+    "month": "2026-12",
+    "html": "Our paper <a href=\"#dssd\">DSSD</a> was accepted at <strong>ICLR 2027</strong>."
+  },
+  {
+    "month": "2026-11",
+    "html": "Our work on <a href=\"#zsas\">zero-shot anomaly segmentation</a> was accepted by <strong>IEEE T-ASE</strong>."
+  },
+  {
+    "month": "2026-11",
+    "html": "We released <a href=\"#decisionad\">DecisionAD</a>, a training-free method for detecting and explaining visual anomalies."
+  },
+  {
+    "month": "2026-08",
+    "html": "I received the <a href=\"#honors\">Grand Prize</a> at the KDMS Summer Conference for my work on temporal diffusion models."
+  },
+  {
+    "month": "2025-08",
+    "html": "I received the <a href=\"#honors\">Best Paper Award</a> at the KDMS Summer Conference for work on caption re-ranking."
+  },
+  {
+    "month": "2025-03",
+    "html": "I started my Ph.D. in Industrial Engineering at Seoul National University."
+  },
+  {
+    "month": "2024-06",
+    "html": "Our team won <a href=\"#honors\">Track 2 of the NICE Challenge</a> at the CVPR workshop."
+  }
+]

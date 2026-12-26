@@ -1,0 +1,9 @@
+#filters:not([hidden]){column-gap:12px}
+#composer{font:inherit;color:var(--ink);background:var(--chip);border:var(--line);border-radius:6px;padding:6px 8px;cursor:pointer}
+#military-band .event{margin:16px 0}
+#military-band .program-tags{margin:0 0 12px}
+.band-photo{margin:16px 0}
+.band-photo a{display:block;cursor:zoom-in}
+.band-photo img{display:block;width:100%;height:auto;border-radius:8px}
+.band-highlights{list-style:disc;padding-left:1.25em}
+.band-highlights li{margin-top:8px;font-size:15px}

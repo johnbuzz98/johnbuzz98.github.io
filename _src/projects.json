@@ -1,0 +1,214 @@
+[
+  {
+    "web": {
+      "logo": "assets/motir.png",
+      "partner": "Ministry of Trade, Industry and Resources",
+      "title": "Thermal process monitoring (TP-MFM)",
+      "summary": "Leading SNU’s work on detecting anomalies in thermal images and sensor data by combining manufacturing foundation models with the physics of heat transfer."
+    },
+    "en": {
+      "title": "Thermal Process Monitoring (TP-MFM)",
+      "role": "Ministry of Trade, Industry and Resources (MOTIR) · Project Manager",
+      "points": [
+        "Lead SNU’s research on detecting anomalies in thermal images and sensor time series.",
+        "Combine foundation models and physics-informed networks to detect abnormal heat transfer."
+      ]
+    },
+    "period": [
+      "Sep 2026",
+      "Present"
+    ],
+    "ko": {
+      "title": "열 공정 이상 탐지 (TP-MFM)",
+      "role": "산업통상부 · 서울대학교 연구팀 과제 관리 책임자",
+      "points": [
+        "열영상과 센서 시계열을 활용한 서울대학교 연구팀의 이상 탐지 연구 총괄",
+        "파운데이션 모델과 물리 정보 신경망을 결합해 열전달 법칙에서 벗어나는 이상 징후 탐지"
+      ]
+    }
+  },
+  {
+    "web": {
+      "logo": "assets/etri.svg",
+      "partner": "ETRI",
+      "title": "Personalized trajectory anomaly detection",
+      "summary": "Built PPMMD to flag unusual GPS trajectories by comparing locations, place types, and movement with each person’s daily routine."
+    },
+    "en": {
+      "title": "Personalized Trajectory Anomaly Detection",
+      "role": "Electronics and Telecommunications Research Institute (ETRI) · Lead Developer",
+      "points": [
+        "Developed PPMMD to detect departures from each person’s daily travel routine.",
+        "Scored GPS points using visit times and frequencies across H3 grid scales, place types, and movement."
+      ]
+    },
+    "period": [
+      "Feb 2026",
+      "Nov 2026"
+    ],
+    "ko": {
+      "title": "개인별 이동 경로 이상 탐지",
+      "role": "한국전자통신연구원(ETRI) · 개발 총괄",
+      "points": [
+        "개인의 일상적인 이동 패턴에서 벗어난 경로를 탐지하는 모델(PPMMD) 개발",
+        "다양한 크기의 H3 격자에서 집계한 시간대별 방문 빈도, 장소 유형, 이동 특성을 바탕으로 GPS 관측점별 이상 점수 산출"
+      ]
+    }
+  },
+  {
+    "web": {
+      "logo": "assets/iitp.svg",
+      "partner": "IITP",
+      "title": "Manufacturing AI agents",
+      "summary": "Designed the multi-agent architecture and built the agent that coordinates factory tasks."
+    },
+    "en": {
+      "title": "Manufacturing AI Agents",
+      "role": "IITP · Lead Developer",
+      "points": [
+        "Designed a multi-agent system to diagnose production problems, predict outcomes, and suggest fixes.",
+        "Built the agent that coordinates tasks and routes requests between agents and factory staff."
+      ]
+    },
+    "period": [
+      "Jul 2025",
+      "Dec 2025"
+    ],
+    "ko": {
+      "title": "제조 현장용 AI 에이전트",
+      "role": "정보통신기획평가원(IITP) · 개발 총괄",
+      "points": [
+        "생산 문제를 진단하고 결과를 예측해 해결책을 제안하는 다중 에이전트 구조 설계",
+        "작업 순서를 조율하고 에이전트와 현장 작업자 간 요청을 전달하는 에이전트 개발"
+      ]
+    }
+  },
+  {
+    "web": {
+      "logo": "assets/samsung.svg",
+      "partner": "Samsung Electronics",
+      "title": "Kitchen robot fault prediction",
+      "summary": "Aligned sensor streams and traced alarm sequences to identify early signs of failure."
+    },
+    "en": {
+      "title": "Predictive Maintenance for Kitchen Robots and Equipment",
+      "role": "Samsung Electronics · Researcher",
+      "points": [
+        "Aligned robot and equipment sensor streams to detect anomalies across devices.",
+        "Traced links between alarms and sensor readings to identify bottlenecks and flag early signs of failure."
+      ]
+    },
+    "period": [
+      "Jul 2025",
+      "Feb 2026"
+    ],
+    "ko": {
+      "title": "주방 로봇 및 설비 예지보전",
+      "role": "삼성전자 · 연구원",
+      "points": [
+        "로봇과 설비의 센서 데이터를 시간 기준으로 정렬해 기기 간 이상 징후 탐지",
+        "경보 기록과 센서값의 관계를 분석해 병목 구간을 찾고 고장 징후를 조기에 탐지"
+      ]
+    }
+  },
+  {
+    "web": {
+      "logo": "assets/kcb.png",
+      "partner": "Korea Credit Bureau",
+      "title": "Explainable credit scoring",
+      "summary": "Built a model that shows how each borrower attribute changes the score."
+    },
+    "en": {
+      "title": "Explainable Credit Scoring",
+      "role": "Korea Credit Bureau (KCB) · Project Manager and Lead Developer",
+      "points": [
+        "Used shape functions to show how each borrower attribute affects the credit score.",
+        "Designed experiments to tune the model and improved predictive performance over existing scoring models."
+      ]
+    },
+    "period": [
+      "Jan 2025",
+      "Aug 2025"
+    ],
+    "ko": {
+      "title": "설명 가능한 개인신용평가",
+      "role": "코리아크레딧뷰로(KCB) · 과제 관리 및 개발 총괄",
+      "points": [
+        "형상 함수를 활용해 개인별 특성이 신용평점에 미치는 영향을 설명하는 모델 구현",
+        "모델 최적화 실험을 설계하고 기존 신용평가 모델 대비 예측 성능 개선"
+      ]
+    }
+  },
+  {
+    "web": {
+      "logo": "assets/hyundai.png",
+      "partner": "Hyundai Motor Company",
+      "title": "EV battery monitoring",
+      "summary": "Designed time-series models to detect and diagnose battery faults in real time."
+    },
+    "en": {
+      "title": "Electric Vehicle Battery Monitoring",
+      "role": "Hyundai Motor Company · Model Developer",
+      "points": [
+        "Designed and optimized a deep learning model to detect anomalies in battery time series.",
+        "Implemented algorithms for real-time battery monitoring and fault diagnosis."
+      ]
+    },
+    "period": [
+      "Feb 2024",
+      "Feb 2025"
+    ],
+    "ko": {
+      "title": "전기차 배터리 이상 탐지",
+      "role": "현대자동차 · 모델 개발",
+      "points": [
+        "배터리 시계열에서 이상 징후를 탐지하는 딥러닝 모델 설계 및 최적화",
+        "실시간 배터리 모니터링 및 고장 진단 알고리즘 구현"
+      ]
+    }
+  },
+  {
+    "en": {
+      "title": "Graduate School and Research Lab Recommendations",
+      "role": "BK21 Phase Four · Business Data Analytics",
+      "points": [
+        "Built a chatbot using a large language model to help undergraduates explore graduate programs.",
+        "Developed a recommendation system for graduate schools and research labs."
+      ]
+    },
+    "period": [
+      "Aug 2023",
+      "Oct 2023"
+    ],
+    "ko": {
+      "title": "대학원 및 연구실 추천",
+      "role": "4단계 BK21 · 비즈니스 데이터 분석",
+      "points": [
+        "학부생의 대학원 탐색을 돕는 대규모 언어 모델 기반 챗봇 개발",
+        "대학원과 연구실을 추천하는 시스템 구축"
+      ]
+    }
+  },
+  {
+    "en": {
+      "title": "Vehicle Specification and Quality Assessment",
+      "role": "Hyundai Motor Company",
+      "points": [
+        "Used vehicle specifications to predict customer satisfaction and expert ratings.",
+        "Used deep learning to locate boundaries and estimate dimensions in vehicle cross sections."
+      ]
+    },
+    "period": [
+      "Mar 2023",
+      "Feb 2024"
+    ],
+    "ko": {
+      "title": "차량 제원 분석 및 품질 평가",
+      "role": "현대자동차",
+      "points": [
+        "차량 제원 데이터베이스를 확충하고 고객 만족도와 전문가 평가 점수를 예측하는 모델 개발",
+        "딥러닝으로 차량 단면 이미지에서 경계를 검출하고 치수 추정"
+      ]
+    }
+  }
+]

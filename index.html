@@ -8,7 +8,21 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="expect" href="#publications" blocking="render">
-<meta name="description" content="Woojun Lee, Ph.D. candidate at Seoul National University. Research on anomaly detection and diffusion models.">
+<link rel="canonical" href="https://woojunlee.me/">
+<meta name="description" content="Woojun Lee, Ph.D. candidate at Seoul National University. Research on anomaly detection, diffusion and vision–language–action models.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Woojun Lee · Seoul National University">
+<meta property="og:description" content="Woojun Lee, Ph.D. candidate at Seoul National University. Research on anomaly detection, diffusion and vision–language–action models.">
+<meta property="og:url" content="https://woojunlee.me/">
+<meta property="og:image" content="https://woojunlee.me/assets/share-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Woojun Lee · Seoul National University">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Woojun Lee · Seoul National University">
+<meta name="twitter:description" content="Woojun Lee, Ph.D. candidate at Seoul National University. Research on anomaly detection, diffusion and vision–language–action models.">
+<meta name="twitter:image" content="https://woojunlee.me/assets/share-home.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://woojunlee.me/", "name": "Woojun Lee · Seoul National University", "mainEntity": {"@type": "Person", "@id": "https://woojunlee.me/#woojun", "name": "Woojun Lee", "alternateName": "이우준", "url": "https://woojunlee.me/", "image": "https://woojunlee.me/assets/woojun.webp", "affiliation": {"@type": "CollegeOrUniversity", "name": "Seoul National University"}, "sameAs": ["https://scholar.google.com/citations?user=pBXlieUAAAAJ", "https://github.com/johnbuzz98", "https://www.linkedin.com/in/woojunlee98/"]}}</script>
 <script src="titles.js" defer></script>
 <script src="citations.js" defer></script>
 <script src="publications.js" defer></script>
@@ -58,14 +72,16 @@
 <section class="bio">
   <h1>About me</h1>
     <p>I’m a Ph.D. candidate in Industrial Engineering at <strong>Seoul National University</strong>, advised by <a href="https://dsba.snu.ac.kr/professor/">Prof. Pilsung Kang</a> in the <a href="https://dsba.snu.ac.kr/">Data Science &amp; Business Analytics Lab (DSBA)</a>.</p>
-    <p>I study <strong>anomaly detection</strong> and <strong>diffusion models</strong>. My recent work explores how vision models can point to evidence of a defect and how diffusion models can learn the motion of physical systems.</p>
-    <p>I’m now extending this work to <strong>vision–language–action (VLA) models</strong>, exploring how robots can use visual observations and language instructions to decide what to do next.</p>
+    <p>I study how AI systems interpret changes in the physical world. My work on <strong>anomaly detection</strong> asks what visual evidence makes a defect identifiable. I also develop <strong>diffusion models</strong> that learn how physical systems evolve over time.</p>
+    <p>In my recent work on <strong>vision–language–action (VLA) models</strong>, I study whether adapting a robot to a new camera view helps it perform other tasks while retaining skills it already learned.</p>
+    <p>Outside the lab, I play <a href="music.html">trombone in orchestras</a>.</p>
   <ul class="interests" aria-label="Research interests">
     <li>Anomaly Detection</li><li>Diffusion Models</li><li>Spatiotemporal Modeling</li><li>Vision–Language–Action</li>
   </ul>
 </section>
 <section class="news">
   <h2>Recent news</h2>
+  <!-- generate:news -->
   <ul>
     <li><time datetime="2026-12">Dec 2026</time><span>Our new preprint <a href="#wsp4vla">WSP4VLA</a> explores how weight edits transfer across robot tasks.</span></li>
     <li><time datetime="2026-12">Dec 2026</time><span>Our paper <a href="#dssd">DSSD</a> was accepted at <strong>ICLR 2027</strong>.</span></li>
@@ -73,40 +89,44 @@
     <li><time datetime="2026-11">Nov 2026</time><span>We released <a href="#decisionad">DecisionAD</a>, a training-free method for detecting and explaining visual anomalies.</span></li>
     <li><time datetime="2026-08">Aug 2026</time><span>I received the <a href="#honors">Grand Prize</a> at the KDMS Summer Conference for my work on temporal diffusion models.</span></li>
   </ul>
-</section>
-<section class="education">
-  <h2>Education</h2>
+  <details class="archive">
+    <summary><span>Show all news</span><span>Show less</span></summary>
+    <h3>2025</h3>
   <ul>
-    <li><img src="assets/snu.png" alt="" width="44" height="44"><div><strong>Seoul National University</strong><br>Ph.D. in Industrial Engineering</div><small>2025 – Present</small></li>
-    <li><img class="for-light" src="assets/ku.png" alt="" width="44" height="44"><img class="for-dark" src="assets/ku-white.png" alt="" width="44" height="44"><div><strong>Korea University</strong><br>Master’s in Industrial and Management Engineering</div><small>2023 – 2025</small></li>
-    <li><img class="for-light" src="assets/ku.png" alt="" width="44" height="44"><img class="for-dark" src="assets/ku-white.png" alt="" width="44" height="44"><div><strong>Korea University</strong><br>B.E. in Industrial and Management Engineering</div><small>2017 – 2023</small></li>
+    <li><time datetime="2025-08">Aug 2025</time><span>I received the <a href="#honors">Best Paper Award</a> at the KDMS Summer Conference for work on caption re-ranking.</span></li>
+    <li><time datetime="2025-03">Mar 2025</time><span>I started my Ph.D. in Industrial Engineering at Seoul National University.</span></li>
   </ul>
+    <h3>2024</h3>
+  <ul>
+    <li><time datetime="2024-06">Jun 2024</time><span>Our team won <a href="#honors">Track 2 of the NICE Challenge</a> at the CVPR workshop.</span></li>
+  </ul>
+  </details>
+  <!-- end:news -->
 </section>
 <section id="publications">
   <div class="heading"><h2>Publications</h2><small>* Equal contribution &nbsp; † Corresponding author</small></div>
 
   <div id="filters" role="group" aria-label="Filter publications" hidden></div>
   <div id="paper-list">
+  <!-- generate:papers -->
   <h3 class="publication-group">Published &amp; accepted</h3>
-  <article id="dssd" data-cite="lee2027dssd">
-    <div><span class="venue">ICLR 2027</span> <span class="topics"><span>Diffusion</span><span>Spatiotemporal Prediction</span></span>
+  <article id="dssd" data-cite="lee2027dssd" data-selected="1">
+    <div><span class="venue">ICLR · 2027</span> <span class="topics"><span>Diffusion</span><span>Spatiotemporal Prediction</span></span>
       <h4 class="paper-title diffuse"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e8f0ff;color:#305cc9" fill="#74acfa"><path d="M15 61Q32 30 50 55T85 47M15 46Q32 15 50 40T85 32M15 76Q32 45 50 70T85 62" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><circle cx="75" cy="21" r="7"/></svg><span class="title-text">Dynamical State-Space Diffusion for Spatiotemporal Prediction</span></h4>
       <p class="authors"><strong>Woojun Lee*</strong>, <a href="https://uye01.github.io/">Hankyeol Kim</a>*, Pilsung Kang<sup>†</sup></p>
       <p class="tldr"><strong>TL;DR</strong> DSSD learns how noise correlates across frames using just 18 additional parameters.</p>
       <div class="links"><a href="https://arxiv.org/abs/2611.06652">Paper ↗</a><a href="https://dsba-lab.github.io/DSSD/">Project ↗</a><a href="https://github.com/DSBA-Lab/DSSD">Code ↗</a></div>
     </div>
   </article>
-
-  <article id="zsas" data-cite="son2026zsas">
-    <div><span class="venue">IEEE T-ASE 2026</span> <span class="topics"><span>Anomaly Segmentation</span><span>Zero-Shot</span></span>
+  <article id="zsas" data-cite="son2026zsas" data-selected="4">
+    <div><span class="venue">IEEE T-ASE · 2026</span> <span class="topics"><span>Anomaly Segmentation</span><span>Zero-Shot</span></span>
       <h4 class="paper-title segment"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#eeeafa;color:#7253bd" fill="#f39b45"><path d="M17 19H68V52H39L26 63V52H17Z" fill="currentColor"/><path d="M28 30H57M28 40H45" stroke="white" stroke-width="5"/><path d="M54 45H82V73H54Z" stroke="currentColor" stroke-width="4" stroke-dasharray="6 4" fill="white"/><path d="M44 65H57V56H69V70H79V82H44Z"/></svg><span class="title-text">Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts</span></h4>
       <p class="authors">Junyeong Son*, <strong>Woojun Lee*</strong>, Siyul Sung, Pilsung Kang<sup>†</sup></p>
       <p class="tldr"><strong>TL;DR</strong> ZSAS uses class descriptions to locate defects in objects it never saw during training.</p>
       <div class="links"><a href="https://doi.org/10.1109/TASE.2026.3752260">Paper ↗</a><a href="https://dsba-lab.github.io/ZSAS/">Project ↗</a><a href="https://github.com/DSBA-Lab/ZSAS">Code ↗</a></div>
     </div>
   </article>
-
-  <article id="memory" data-cite="lee2026memory">
+  <article id="memory" data-cite="lee2026memory" data-selected="5">
     <div><span class="venue">Applied Soft Computing · 2026</span> <span class="topics"><span>Anomaly Detection</span><span>Diffusion</span></span>
       <h4 class="paper-title recall"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e4f3ff;color:#126795" fill="#54b3e0"><path d="M14 61L50 43L86 61L50 81Z" fill="currentColor"/><path d="M14 47L50 29L86 47L50 67Z" stroke="white" stroke-width="3"/><path d="M14 33L50 15L86 33L50 53Z" fill="currentColor" stroke="white" stroke-width="3"/><circle cx="50" cy="34" r="7" fill="white"/></svg><span class="title-text">Memory Bank-Guided Diffusion Model for Lightweight Anomaly Detection</span></h4>
       <p class="authors"><strong>Woojun Lee</strong>, Pilsung Kang<sup>†</sup></p>
@@ -114,8 +134,7 @@
       <div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S1568494625015285">Paper ↗</a></div>
     </div>
   </article>
-
-  <article data-cite="kim2025robustmixgen">
+  <article id="robustmixgen" data-cite="kim2025robustmixgen">
     <div><span class="venue">Neurocomputing · 2025</span> <span class="topics"><span>Vision–Language</span><span>Data Augmentation</span></span>
       <h4 class="paper-title mix"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#f8e9f3;color:#ab4179" fill="#e08abb"><rect x="17" y="18" width="46" height="46" rx="10" fill="currentColor"/><rect x="37" y="37" width="46" height="46" rx="10"/><path d="M37 64V47Q37 37 47 37H63V54Q63 64 53 64Z" fill="white"/></svg><span class="title-text">RobustMixGen: Data Augmentation for Enhancing Robustness of Visual-Language Models in the Presence of Distribution Shift</span></h4>
       <p class="authors">Sunwoo Kim, Hun Im, <strong>Woojun Lee</strong>, Seonggye Lee, Pilsung Kang<sup>†</sup></p>
@@ -123,8 +142,7 @@
       <div class="links"><a href="https://www.sciencedirect.com/science/article/pii/S0925231224019386">Paper ↗</a></div>
     </div>
   </article>
-
-  <article data-cite="jeong2024nice">
+  <article id="nice" data-cite="jeong2024nice">
     <div><span class="venue">CVPR Workshops · 2024</span> <span class="topics"><span>Vision–Language</span><span>Caption Ranking</span></span>
       <h4 class="paper-title rank"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e6f6ed;color:#187251" fill="#58bd91"><path d="M17 21H69V59H37L23 71V59H17Z" fill="currentColor"/><path d="M28 34H58M28 45H46" stroke="white" stroke-width="5"/><circle cx="65" cy="62" r="19"/><path d="M55 62L62 69L75 55" stroke="white" fill="none" stroke-width="5"/></svg><span class="title-text">Caption Re-ranking Evaluation Using Ensembled CLIP and Consensus Scores</span></h4>
       <p class="authors">Kiyoon Jeong*, <strong>Woojun Lee*</strong>, Woongchan Nam, Minjeong Ma, Pilsung Kang<sup>†</sup></p>
@@ -132,9 +150,8 @@
       <div class="links"><a href="https://arxiv.org/abs/2405.01028">Paper ↗</a><a href="https://github.com/DSBA-Lab/ECO">Code ↗</a></div>
     </div>
   </article>
-
   <h3 class="publication-group">Preprints &amp; manuscripts under review</h3>
-  <article id="wsp4vla" data-cite="kim2026wsp4vla">
+  <article id="wsp4vla" data-cite="kim2026wsp4vla" data-selected="2">
     <div><span class="venue">Preprint · 2026</span> <span class="topics"><span>Vision–Language–Action</span><span>Robot Learning</span></span>
       <h4 class="paper-title transfer"><svg class="symbol" aria-hidden="true" viewBox="0 0 32 32" style="background:#daf5ec;color:#116a60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M16 3v6M6 9h20v5H6zM8 14v7l4 3m12-10v7l-4 3"/><rect x="12" y="18" width="8" height="10" rx="1" fill="#ffbd49" stroke-width="1.5"/></svg><span class="title-text">WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models</span></h4>
       <p class="authors"><a href="https://uye01.github.io/">Hankyeol Kim</a>, Jinwoo Park, <strong>Woojun Lee</strong>, Jaeik Park, Pilsung Kang<sup>†</sup></p>
@@ -142,8 +159,7 @@
       <div class="links"><a href="https://arxiv.org/abs/2612.41035">Paper ↗</a><a href="https://dsba-lab.github.io/WSP4VLA/">Project ↗</a><a href="https://github.com/DSBA-Lab/WSP4VLA">Code ↗</a></div>
     </div>
   </article>
-
-  <article id="decisionad" data-cite="lee2026decisionad">
+  <article id="decisionad" data-cite="lee2026decisionad" data-selected="3">
     <div><span class="venue">Preprint · 2026</span> <span class="topics"><span>Anomaly Detection</span><span>Training-Free</span></span>
       <h4 class="paper-title detect"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e2f6f4;color:#097477" fill="#ff7857"><path d="M33 19H19V33M67 19H81V33M19 67V81H33M67 81H81V67" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path fill="currentColor" d="M22 50Q50 13 78 50Q50 87 22 50Z"/><circle cx="50" cy="50" r="12" fill="white"/><circle cx="53" cy="47" r="8"/></svg><span class="title-text">DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence</span></h4>
       <p class="authors"><strong>Woojun Lee</strong>, Jungi Lee, Pilsung Kang<sup>†</sup></p>
@@ -151,46 +167,70 @@
       <div class="links"><a href="https://arxiv.org/abs/2611.41111">Paper ↗</a><a href="https://dsba-lab.github.io/DecisionAD/">Project ↗</a><a href="https://github.com/DSBA-Lab/DecisionAD">Code ↗</a></div>
     </div>
   </article>
-
-  <article data-cite="lee2026noba">
+  <article id="noba" data-cite="lee2026noba">
     <div><span class="venue">Preprint · 2026</span> <span class="topics"><span>Tabular Data</span><span>Anomaly Detection</span></span>
       <h4 class="paper-title normalize"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#fceee4;color:#a14c20" fill="#ef9560"><path d="M18 73H82" stroke="currentColor" stroke-width="5"/><path d="M23 64V43M40 64V32M57 64V46" stroke="currentColor" stroke-width="11"/><path d="M74 64V20" stroke="#ef9560" stroke-width="11"/><path d="M14 40H87" stroke="white" stroke-width="3" stroke-dasharray="5 3"/></svg><span class="title-text">Revisiting Batch Normalization for Semi-Supervised Anomaly Detection on Tabular Datasets</span></h4>
       <p class="authors">Jungi Lee, Jaekyuk Heo, <strong>Woojun Lee</strong>, Jungkwon Kim, Pilsung Kang<sup>†</sup></p>
       <p class="tldr"><strong>TL;DR</strong> NoBa computes batch statistics from normal samples alone so oversampled anomalies don’t skew normalization.</p>
-
     </div>
   </article>
-
-  <article data-cite="nam2026realsynth">
+  <article id="realsynth" data-cite="nam2026realsynth">
     <div><span class="venue">Information Sciences · Under review</span> <span class="topics"><span>3D Anomaly Detection</span><span>Anomaly Synthesis</span></span>
       <h4 class="paper-title synth"><svg class="symbol" aria-hidden="true" viewBox="0 0 24 24" fill="none" style="background:#162c49"><path d="M2 9 12 4 22 9 12 14Z" fill="#7ae0db"/><path d="M2 9v6l10 5 10-5V9l-10 5Z" fill="#318599"/><path d="M12 14v6l10-5V9Z" fill="#27627b"/><path d="M3 13q4 2 6 1t3-4q1-3 3 0t6 3" stroke="white" stroke-width="1.5"/><ellipse cx="12" cy="8" rx="3.6" ry="2.5" fill="#ff8653"/></svg><span class="title-text">RealSynth: A Realistic Anomaly Synthesis Strategy in 3D Anomaly Detection</span></h4>
       <p class="authors">Woongchan Nam*, <strong>Woojun Lee*</strong>, Pilsung Kang<sup>†</sup></p>
       <p class="tldr"><strong>TL;DR</strong> RealSynth trains 3D detectors to locate defects by blending patches from similar RGB images and deforming the depth surface in the same regions.</p>
     </div>
   </article>
+  <!-- end:papers -->
+
   </div>
 </section>
-<section id="projects"><h2>Selected projects</h2>
+<section id="projects"><h2>Research &amp; industry projects</h2>
+  <!-- generate:projects -->
   <div class="row"><img class="partner" src="assets/motir.png" alt="Ministry of Trade, Industry and Resources"><div><h3>Thermal process monitoring (TP-MFM)</h3><small>Sep 2026–present</small><p><strong>Project manager.</strong> Leading SNU’s work on detecting anomalies in thermal images and sensor data by combining manufacturing foundation models with the physics of heat transfer.</p></div></div>
   <div class="row"><img class="partner" src="assets/etri.svg" alt="ETRI"><div><h3>Personalized trajectory anomaly detection</h3><small>2026</small><p><strong>Lead developer.</strong> Built PPMMD to flag unusual GPS trajectories by comparing locations, place types, and movement with each person’s daily routine.</p></div></div>
-  <div class="row"><img class="partner" src="assets/samsung.svg" alt="Samsung Electronics"><div><h3>Kitchen robot fault prediction</h3><small>2025–26</small><p><strong>Researcher.</strong> Aligned sensor streams and traced alarm sequences to identify early signs of failure.</p></div></div>
   <div class="row"><img class="partner" src="assets/iitp.svg" alt="IITP"><div><h3>Manufacturing AI agents</h3><small>2025</small><p><strong>Lead developer.</strong> Designed the multi-agent architecture and built the agent that coordinates factory tasks.</p></div></div>
+  <div class="row"><img class="partner" src="assets/samsung.svg" alt="Samsung Electronics"><div><h3>Kitchen robot fault prediction</h3><small>2025–26</small><p><strong>Researcher.</strong> Aligned sensor streams and traced alarm sequences to identify early signs of failure.</p></div></div>
   <div class="row"><img class="partner" src="assets/kcb.png" alt="Korea Credit Bureau"><div><h3>Explainable credit scoring</h3><small>2025</small><p><strong>Project manager &amp; lead developer.</strong> Built a model that shows how each borrower attribute changes the score.</p></div></div>
   <div class="row"><img class="partner" src="assets/hyundai.png" alt="Hyundai Motor Company"><div><h3>EV battery monitoring</h3><small>2024–25</small><p><strong>Model developer.</strong> Designed time-series models to detect and diagnose battery faults in real time.</p></div></div>
+  <!-- end:projects -->
+</section>
+<section class="education">
+  <h2>Education</h2>
+  <!-- generate:education -->
+  <ul>
+    <li><img src="assets/snu.png" width="44" height="44" alt=""><div><strong>Seoul National University</strong><br>Ph.D. in Industrial Engineering</div><small>2025 – Present</small></li>
+    <li><img class="for-light" src="assets/ku.png" width="44" height="44" alt=""><img class="for-dark" src="assets/ku-white.png" width="44" height="44" alt=""><div><strong>Korea University</strong><br>Master’s in Industrial and Management Engineering</div><small>2023 – 2025</small></li>
+    <li><img class="for-light" src="assets/ku.png" width="44" height="44" alt=""><img class="for-dark" src="assets/ku-white.png" width="44" height="44" alt=""><div><strong>Korea University</strong><br>B.E. in Industrial and Management Engineering</div><small>2017 – 2023</small></li>
+  </ul>
+  <!-- end:education -->
+</section>
+<section class="education experience">
+  <h2>Experience</h2>
+  <!-- generate:experience -->
+  <ul>
+    <li><img src="assets/tikitaka.svg" width="44" height="44" alt=""><div><strong>Tikitaka Solution</strong><br>Co-founder &amp; COO</div><small>Jan 2022 – Feb 2023</small></li>
+  </ul>
+  <!-- end:experience -->
 </section>
 <section class="honors" id="honors">
   <h2>Honors &amp; scholarships</h2>
+  <!-- generate:awards -->
   <h3>Awards</h3><ul>
-    <li><img src="assets/kdms.png" width="52" height="35" alt=""><div><strong>Grand Prize (Paper Award)</strong><br>Korean Data Mining Society Summer Conference<br><em>State-Space Dynamics for Temporal Diffusion Models</em></div><small>Aug 2026</small></li>
-    <li><img src="assets/kdms.png" width="52" height="35" alt=""><div><strong>Best Paper Award</strong><br>Korean Data Mining Society Summer Conference<br><em>Caption Quality Improvement through CLIP and Consensus Score-based Caption Re-ranking</em></div><small>Aug 2025</small></li>
-    <li><img src="assets/lgai.png" width="52" height="35" alt=""><div><strong>Track 2 Winner</strong><br>LG AI Research · NICE Workshop at CVPR</div><small>Jun 2024</small></li></ul>
+    <li><img src="assets/kdms.png" width="52" height="35" alt=""><div><strong>Grand Prize</strong><br>KDMS Summer Conference<br><em>State-Space Dynamics for Temporal Diffusion Models</em></div><small>Aug 2026</small></li>
+    <li><img src="assets/kdms.png" width="52" height="35" alt=""><div><strong>Best Paper Award</strong><br>KDMS Summer Conference<br><em>Caption Quality Improvement through CLIP and Consensus Score-based Caption Re-ranking</em></div><small>Aug 2025</small></li>
+    <li><img src="assets/hyundai.png" width="52" height="35" alt=""><div><strong>Outstanding Industry-Academia Project</strong><br>Hyundai Motor Group Tech Summit<br><em>Electric Vehicle Battery Monitoring</em></div><small>2025</small></li>
+    <li><img src="assets/lgai.png" width="52" height="35" alt=""><div><strong>Track 2 Winner</strong><br>LG AI Research · NICE Workshop at CVPR</div><small>Jun 2024</small></li>
+  </ul>
   <h3>Scholarships &amp; fellowships</h3><ul>
     <li><img src="assets/snu.png" width="52" height="35" alt=""><div><strong>Teaching and Research Support Scholarship</strong><br>Seoul National University</div><small>Spring 2026</small></li>
     <li><img src="assets/bk21.png" width="52" height="35" alt=""><div><strong>BK21 Phase Four Scholarship</strong><br>Seoul National University</div><small>Fall 2025</small></li>
     <li><img src="assets/scholarship.png" width="52" height="35" alt=""><div><strong>AI Seoul Tech Graduate School Scholarship</strong><br>Seoul Scholarship Foundation</div><small>Nov 2025</small></li>
     <li><img src="assets/bk21.png" width="52" height="35" alt=""><div><strong>BK21 Fellowship</strong><br>Big Data Analytics System, Education &amp; Research</div><small>2023, 2024</small></li>
     <li><img class="for-light" src="assets/ku.png" width="52" height="35" alt=""><img class="for-dark" src="assets/ku-white.png" width="52" height="35" alt=""><div><strong>Student Affairs Special Scholarship</strong><br>Korea University · Both semesters</div><small>2021, 2022</small></li>
-    <li><img class="for-light" src="assets/ku.png" width="52" height="35" alt=""><img class="for-dark" src="assets/ku-white.png" width="52" height="35" alt=""><div><strong>Special Scholarship</strong><br>Korea University</div><small>Feb 2022</small></li></ul>
+    <li><img class="for-light" src="assets/ku.png" width="52" height="35" alt=""><img class="for-dark" src="assets/ku-white.png" width="52" height="35" alt=""><div><strong>Special Scholarship</strong><br>Korea University</div><small>Feb 2022</small></li>
+  </ul>
+  <!-- end:awards -->
 </section>
 <footer><a href="#top">Back to top ↑</a></footer>
 </main>

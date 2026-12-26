@@ -1,0 +1,264 @@
+[
+  {
+    "id": "dssd",
+    "key": "lee2027dssd",
+    "title": "Dynamical State-Space Diffusion for Spatiotemporal Prediction",
+    "authors": [
+      "Woojun Lee*",
+      "Hankyeol Kim*",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "inproceedings",
+      "year": 2027,
+      "booktitle": "International Conference on Learning Representations"
+    },
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.06652",
+      "Project": "https://dsba-lab.github.io/DSSD/",
+      "Code": "https://github.com/DSBA-Lab/DSSD"
+    },
+    "topics": [
+      "Diffusion",
+      "Spatiotemporal Prediction"
+    ],
+    "summary": "DSSD learns how noise correlates across frames using just 18 additional parameters.",
+    "animation": "diffuse",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 100 100\" style=\"background:#e8f0ff;color:#305cc9\" fill=\"#74acfa\"><path d=\"M15 61Q32 30 50 55T85 47M15 46Q32 15 50 40T85 32M15 76Q32 45 50 70T85 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"75\" cy=\"21\" r=\"7\"/></svg>",
+    "selected": 1,
+    "short": "ICLR",
+    "conference": "ICLR"
+  },
+  {
+    "id": "zsas",
+    "key": "son2026zsas",
+    "title": "Zero-Shot Anomaly Segmentation With Class-Specific Text Prompts",
+    "authors": [
+      "Junyeong Son*",
+      "Woojun Lee*",
+      "Siyul Sung",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "article",
+      "year": 2026,
+      "journal": "IEEE Transactions on Automation Science and Engineering",
+      "volume": 23,
+      "pages": "20270--20285",
+      "doi": "10.1109/TASE.2026.3752260"
+    },
+    "links": {
+      "Paper": "https://doi.org/10.1109/TASE.2026.3752260",
+      "Project": "https://dsba-lab.github.io/ZSAS/",
+      "Code": "https://github.com/DSBA-Lab/ZSAS"
+    },
+    "topics": [
+      "Anomaly Segmentation",
+      "Zero-Shot"
+    ],
+    "summary": "ZSAS uses class descriptions to locate defects in objects it never saw during training.",
+    "animation": "segment",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 100 100\" style=\"background:#eeeafa;color:#7253bd\" fill=\"#f39b45\"><path d=\"M17 19H68V52H39L26 63V52H17Z\" fill=\"currentColor\"/><path d=\"M28 30H57M28 40H45\" stroke=\"white\" stroke-width=\"5\"/><path d=\"M54 45H82V73H54Z\" stroke=\"currentColor\" stroke-width=\"4\" stroke-dasharray=\"6 4\" fill=\"white\"/><path d=\"M44 65H57V56H69V70H79V82H44Z\"/></svg>",
+    "selected": 4,
+    "short": "IEEE T-ASE"
+  },
+  {
+    "id": "memory",
+    "key": "lee2026memory",
+    "title": "Memory Bank-Guided Diffusion Model for Lightweight Anomaly Detection",
+    "authors": [
+      "Woojun Lee",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "article",
+      "year": 2026,
+      "journal": "Applied Soft Computing",
+      "volume": 186,
+      "pages": "114215",
+      "doi": "10.1016/j.asoc.2025.114215"
+    },
+    "links": {
+      "Paper": "https://www.sciencedirect.com/science/article/pii/S1568494625015285"
+    },
+    "topics": [
+      "Anomaly Detection",
+      "Diffusion"
+    ],
+    "summary": "LAMBDA retrieves a nearby normal representation to guide denoising and reveal defects.",
+    "animation": "recall",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 100 100\" style=\"background:#e4f3ff;color:#126795\" fill=\"#54b3e0\"><path d=\"M14 61L50 43L86 61L50 81Z\" fill=\"currentColor\"/><path d=\"M14 47L50 29L86 47L50 67Z\" stroke=\"white\" stroke-width=\"3\"/><path d=\"M14 33L50 15L86 33L50 53Z\" fill=\"currentColor\" stroke=\"white\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"34\" r=\"7\" fill=\"white\"/></svg>",
+    "selected": 5
+  },
+  {
+    "id": "robustmixgen",
+    "key": "kim2025robustmixgen",
+    "title": "RobustMixGen: Data Augmentation for Enhancing Robustness of Visual-Language Models in the Presence of Distribution Shift",
+    "authors": [
+      "Sunwoo Kim",
+      "Hun Im",
+      "Woojun Lee",
+      "Seonggye Lee",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "article",
+      "year": 2025,
+      "journal": "Neurocomputing",
+      "volume": 619,
+      "pages": "129167",
+      "doi": "10.1016/j.neucom.2024.129167"
+    },
+    "links": {
+      "Paper": "https://www.sciencedirect.com/science/article/pii/S0925231224019386"
+    },
+    "topics": [
+      "Vision–Language",
+      "Data Augmentation"
+    ],
+    "summary": "RobustMixGen mixes objects and backgrounds and joins their captions to reduce spurious correlations.",
+    "animation": "mix",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 100 100\" style=\"background:#f8e9f3;color:#ab4179\" fill=\"#e08abb\"><rect x=\"17\" y=\"18\" width=\"46\" height=\"46\" rx=\"10\" fill=\"currentColor\"/><rect x=\"37\" y=\"37\" width=\"46\" height=\"46\" rx=\"10\"/><path d=\"M37 64V47Q37 37 47 37H63V54Q63 64 53 64Z\" fill=\"white\"/></svg>"
+  },
+  {
+    "id": "nice",
+    "key": "jeong2024nice",
+    "title": "Caption Re-ranking Evaluation Using Ensembled CLIP and Consensus Scores",
+    "authors": [
+      "Kiyoon Jeong*",
+      "Woojun Lee*",
+      "Woongchan Nam",
+      "Minjeong Ma",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "inproceedings",
+      "year": 2024,
+      "prefix": "Technical Report of NICE Challenge at CVPR 2024: ",
+      "booktitle": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "pages": "7366--7372",
+      "doi": "10.1109/CVPRW63382.2024.00732"
+    },
+    "links": {
+      "Paper": "https://arxiv.org/abs/2405.01028",
+      "Code": "https://github.com/DSBA-Lab/ECO"
+    },
+    "topics": [
+      "Vision–Language",
+      "Caption Ranking"
+    ],
+    "summary": "ECO ranks captions by combining image–text alignment with agreement among candidate captions.",
+    "animation": "rank",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 100 100\" style=\"background:#e6f6ed;color:#187251\" fill=\"#58bd91\"><path d=\"M17 21H69V59H37L23 71V59H17Z\" fill=\"currentColor\"/><path d=\"M28 34H58M28 45H46\" stroke=\"white\" stroke-width=\"5\"/><circle cx=\"65\" cy=\"62\" r=\"19\"/><path d=\"M55 62L62 69L75 55\" stroke=\"white\" fill=\"none\" stroke-width=\"5\"/></svg>",
+    "short": "CVPR Workshops"
+  },
+  {
+    "id": "wsp4vla",
+    "key": "kim2026wsp4vla",
+    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+    "authors": [
+      "Hankyeol Kim",
+      "Jinwoo Park",
+      "Woojun Lee",
+      "Jaeik Park",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "misc",
+      "year": 2026,
+      "archivePrefix": "arXiv",
+      "primaryClass": "cs.RO",
+      "eprint": "2612.41035"
+    },
+    "links": {
+      "Paper": "https://arxiv.org/abs/2612.41035",
+      "Project": "https://dsba-lab.github.io/WSP4VLA/",
+      "Code": "https://github.com/DSBA-Lab/WSP4VLA"
+    },
+    "topics": [
+      "Vision–Language–Action",
+      "Robot Learning"
+    ],
+    "summary": "A shared weight update improved robot performance on tasks held out from calibration in seven of eight settings with altered images, but hurt performance on clean images in three of those seven.",
+    "animation": "transfer",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 32 32\" style=\"background:#daf5ec;color:#116a60\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"><path d=\"M16 3v6M6 9h20v5H6zM8 14v7l4 3m12-10v7l-4 3\"/><rect x=\"12\" y=\"18\" width=\"8\" height=\"10\" rx=\"1\" fill=\"#ffbd49\" stroke-width=\"1.5\"/></svg>",
+    "selected": 2
+  },
+  {
+    "id": "decisionad",
+    "key": "lee2026decisionad",
+    "title": "DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence",
+    "authors": [
+      "Woojun Lee",
+      "Jungi Lee",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "misc",
+      "year": 2026,
+      "archivePrefix": "arXiv",
+      "eprint": "2611.41111"
+    },
+    "links": {
+      "Paper": "https://arxiv.org/abs/2611.41111",
+      "Project": "https://dsba-lab.github.io/DecisionAD/",
+      "Code": "https://github.com/DSBA-Lab/DecisionAD"
+    },
+    "topics": [
+      "Anomaly Detection",
+      "Training-Free"
+    ],
+    "summary": "DecisionAD uses the same evidence map to locate a defect and estimate the probability that it exists.",
+    "animation": "detect",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 100 100\" style=\"background:#e2f6f4;color:#097477\" fill=\"#ff7857\"><path d=\"M33 19H19V33M67 19H81V33M19 67V81H33M67 81H81V67\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\" stroke-linecap=\"round\"/><path fill=\"currentColor\" d=\"M22 50Q50 13 78 50Q50 87 22 50Z\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"white\"/><circle cx=\"53\" cy=\"47\" r=\"8\"/></svg>",
+    "selected": 3
+  },
+  {
+    "id": "noba",
+    "key": "lee2026noba",
+    "title": "Revisiting Batch Normalization for Semi-Supervised Anomaly Detection on Tabular Datasets",
+    "authors": [
+      "Jungi Lee",
+      "Jaekyuk Heo",
+      "Woojun Lee",
+      "Jungkwon Kim",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "unpublished",
+      "year": 2026,
+      "note": "Preprint"
+    },
+    "links": {},
+    "topics": [
+      "Tabular Data",
+      "Anomaly Detection"
+    ],
+    "summary": "NoBa computes batch statistics from normal samples alone so oversampled anomalies don’t skew normalization.",
+    "animation": "normalize",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 100 100\" style=\"background:#fceee4;color:#a14c20\" fill=\"#ef9560\"><path d=\"M18 73H82\" stroke=\"currentColor\" stroke-width=\"5\"/><path d=\"M23 64V43M40 64V32M57 64V46\" stroke=\"currentColor\" stroke-width=\"11\"/><path d=\"M74 64V20\" stroke=\"#ef9560\" stroke-width=\"11\"/><path d=\"M14 40H87\" stroke=\"white\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/></svg>"
+  },
+  {
+    "id": "realsynth",
+    "key": "nam2026realsynth",
+    "title": "RealSynth: A Realistic Anomaly Synthesis Strategy in 3D Anomaly Detection",
+    "authors": [
+      "Woongchan Nam*",
+      "Woojun Lee*",
+      "Pilsung Kang†"
+    ],
+    "bib": {
+      "type": "unpublished",
+      "year": 2026,
+      "note": "Under review at Information Sciences"
+    },
+    "links": {},
+    "topics": [
+      "3D Anomaly Detection",
+      "Anomaly Synthesis"
+    ],
+    "summary": "RealSynth trains 3D detectors to locate defects by blending patches from similar RGB images and deforming the depth surface in the same regions.",
+    "animation": "synth",
+    "icon": "<svg class=\"symbol\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" style=\"background:#162c49\"><path d=\"M2 9 12 4 22 9 12 14Z\" fill=\"#7ae0db\"/><path d=\"M2 9v6l10 5 10-5V9l-10 5Z\" fill=\"#318599\"/><path d=\"M12 14v6l10-5V9Z\" fill=\"#27627b\"/><path d=\"M3 13q4 2 6 1t3-4q1-3 3 0t6 3\" stroke=\"white\" stroke-width=\"1.5\"/><ellipse cx=\"12\" cy=\"8\" rx=\"3.6\" ry=\"2.5\" fill=\"#ff8653\"/></svg>"
+  }
+]

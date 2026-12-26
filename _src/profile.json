@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12",
+  "education": [
+    {
+      "logo": "snu",
+      "en": [
+        "Seoul National University",
+        "Ph.D. in Industrial Engineering"
+      ],
+      "ko": [
+        "서울대학교",
+        "산업공학과 박사과정 수료"
+      ],
+      "period": [
+        "Mar 2025",
+        "Present"
+      ],
+      "advisor": true
+    },
+    {
+      "logo": "ku",
+      "en": [
+        "Korea University",
+        "Master’s in Industrial and Management Engineering"
+      ],
+      "ko": [
+        "고려대학교",
+        "산업경영공학 석사"
+      ],
+      "period": [
+        "Mar 2023",
+        "Feb 2025"
+      ],
+      "advisor": true
+    },
+    {
+      "logo": "ku",
+      "en": [
+        "Korea University",
+        "B.E. in Industrial and Management Engineering"
+      ],
+      "ko": [
+        "고려대학교",
+        "공학사(산업경영공학 전공)"
+      ],
+      "period": [
+        "Mar 2017",
+        "Feb 2023"
+      ]
+    }
+  ],
+  "experience": {
+    "company": "Tikitaka Solution",
+    "period": [
+      "Jan 2022",
+      "Feb 2023"
+    ],
+    "en": "Co-founder & COO",
+    "ko": "공동 창업자 겸 최고운영책임자(COO)"
+  }
+}

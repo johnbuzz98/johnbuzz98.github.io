@@ -1,24 +1,68 @@
 (() => {
   const records = {
-    kim2026wsp4vla: {type: 'misc', year: 2026, archivePrefix: 'arXiv', primaryClass: 'cs.RO',
-      eprint: '2612.41035', url: 'https://arxiv.org/abs/2612.41035'},
-    lee2027dssd: {type: 'inproceedings', year: 2027,
-      booktitle: 'International Conference on Learning Representations', url: 'https://arxiv.org/abs/2611.06652'},
-    son2026zsas: {type: 'article', year: 2026,
-      journal: 'IEEE Transactions on Automation Science and Engineering', volume: 23,
-      pages: '20270--20285', doi: '10.1109/TASE.2026.3752260'},
-    lee2026memory: {type: 'article', year: 2026, journal: 'Applied Soft Computing',
-      volume: 186, pages: '114215', doi: '10.1016/j.asoc.2025.114215'},
-    jeong2024nice: {type: 'inproceedings', year: 2024,
-      prefix: 'Technical Report of NICE Challenge at CVPR 2024: ',
-      booktitle: 'IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)',
-      pages: '7366--7372', doi: '10.1109/CVPRW63382.2024.00732'},
-    kim2025robustmixgen: {type: 'article', year: 2025, journal: 'Neurocomputing',
-      volume: 619, pages: '129167', doi: '10.1016/j.neucom.2024.129167'},
-    nam2026realsynth: {type: 'unpublished', year: 2026, note: 'Under review at Information Sciences'},
-    lee2026decisionad: {type: 'misc', year: 2026, archivePrefix: 'arXiv',
-      eprint: '2611.41111', url: 'https://arxiv.org/abs/2611.41111'},
-    lee2026noba: {type: 'unpublished', year: 2026, note: 'Preprint'}
+    "lee2027dssd": {
+      "type": "inproceedings",
+      "year": 2027,
+      "booktitle": "International Conference on Learning Representations",
+      "url": "https://arxiv.org/abs/2611.06652"
+    },
+    "son2026zsas": {
+      "type": "article",
+      "year": 2026,
+      "journal": "IEEE Transactions on Automation Science and Engineering",
+      "volume": 23,
+      "pages": "20270--20285",
+      "doi": "10.1109/TASE.2026.3752260"
+    },
+    "lee2026memory": {
+      "type": "article",
+      "year": 2026,
+      "journal": "Applied Soft Computing",
+      "volume": 186,
+      "pages": "114215",
+      "doi": "10.1016/j.asoc.2025.114215"
+    },
+    "kim2025robustmixgen": {
+      "type": "article",
+      "year": 2025,
+      "journal": "Neurocomputing",
+      "volume": 619,
+      "pages": "129167",
+      "doi": "10.1016/j.neucom.2024.129167"
+    },
+    "jeong2024nice": {
+      "type": "inproceedings",
+      "year": 2024,
+      "prefix": "Technical Report of NICE Challenge at CVPR 2024: ",
+      "booktitle": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
+      "pages": "7366--7372",
+      "doi": "10.1109/CVPRW63382.2024.00732"
+    },
+    "kim2026wsp4vla": {
+      "type": "misc",
+      "year": 2026,
+      "archivePrefix": "arXiv",
+      "primaryClass": "cs.RO",
+      "eprint": "2612.41035",
+      "url": "https://arxiv.org/abs/2612.41035"
+    },
+    "lee2026decisionad": {
+      "type": "misc",
+      "year": 2026,
+      "archivePrefix": "arXiv",
+      "eprint": "2611.41111",
+      "url": "https://arxiv.org/abs/2611.41111"
+    },
+    "lee2026noba": {
+      "type": "unpublished",
+      "year": 2026,
+      "note": "Preprint"
+    },
+    "nam2026realsynth": {
+      "type": "unpublished",
+      "year": 2026,
+      "note": "Under review at Information Sciences"
+    }
   };
 
   const dialog = document.querySelector('#citation');

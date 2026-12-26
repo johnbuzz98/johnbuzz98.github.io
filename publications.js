@@ -3,8 +3,8 @@
   const filters = document.getElementById('filters');
   const all = [...list.children];
   const split = all.indexOf(list.querySelectorAll('.publication-group')[1]);
-  const selected = ['dssd', 'wsp4vla', 'decisionad', 'zsas', 'memory']
-    .map(id => list.querySelector('#' + id));
+  const selected = all.filter(item => item.hasAttribute('data-selected'))
+    .sort((a, b) => Number(a.dataset.selected) - Number(b.dataset.selected));
   const views = {
     Selected: selected,
     All: all,

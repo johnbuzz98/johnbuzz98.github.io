@@ -1,0 +1,141 @@
+{
+  "awards": [
+    {
+      "en": {
+        "label": "Grand Prize, KDMS Summer Conference",
+        "date": "Aug 2026",
+        "detail": "State-Space Dynamics for Temporal Diffusion Models"
+      },
+      "ko": {
+        "label": "한국데이터마이닝학회 하계 학술대회 논문 대상",
+        "date": "2026년 8월",
+        "detail": "State-Space Dynamics for Temporal Diffusion Models"
+      },
+      "logo": "kdms.png"
+    },
+    {
+      "en": {
+        "label": "Best Paper Award, KDMS Summer Conference",
+        "date": "Aug 2025",
+        "detail": "Caption Quality Improvement through CLIP and Consensus Score-based Caption Re-ranking"
+      },
+      "ko": {
+        "label": "한국데이터마이닝학회 하계 학술대회 최우수 논문상",
+        "date": "2025년 8월",
+        "detail": "CLIP 및 합의 점수 기반 캡션 재정렬을 통한 캡션 품질 향상"
+      },
+      "logo": "kdms.png"
+    },
+    {
+      "en": {
+        "label": "Outstanding Industry-Academia Project, Hyundai Motor Group Tech Summit",
+        "date": "2025",
+        "detail": "Electric Vehicle Battery Monitoring"
+      },
+      "ko": {
+        "label": "현대자동차그룹 테크 서밋 우수 산학 협력 과제",
+        "date": "2025년",
+        "detail": "전기차 배터리 이상 탐지"
+      },
+      "logo": "hyundai.png"
+    },
+    {
+      "en": {
+        "label": "Track 2 Winner, NICE Workshop at CVPR",
+        "date": "Jun 2024",
+        "detail": "LG AI Research, SNU, and AWS. Proposed the main caption evaluation method as co-first author."
+      },
+      "ko": {
+        "label": "CVPR NICE 워크숍 트랙 2 우승",
+        "date": "2024년 6월",
+        "detail": "공동 제1저자로 캡션 평가 방법 제안 (LG AI연구원·서울대학교·AWS)"
+      },
+      "logo": "lgai.png",
+      "event": "LG AI Research · NICE Workshop at CVPR"
+    }
+  ],
+  "scholarships": [
+    {
+      "en": {
+        "label": "Teaching and Research Support Scholarship",
+        "date": "Spring 2026",
+        "detail": "Seoul National University"
+      },
+      "ko": {
+        "label": "강의·연구지원장학금",
+        "date": "2026년 1학기",
+        "detail": "서울대학교"
+      },
+      "logo": "snu.png"
+    },
+    {
+      "en": {
+        "label": "BK21 Phase Four Scholarship",
+        "date": "Fall 2025",
+        "detail": "Seoul National University"
+      },
+      "ko": {
+        "label": "4단계 BK21 장학금",
+        "date": "2025년 2학기",
+        "detail": "서울대학교"
+      },
+      "logo": "bk21.png"
+    },
+    {
+      "en": {
+        "label": "AI Seoul Tech Graduate School Scholarship",
+        "date": "Nov 2025",
+        "detail": "Seoul Scholarship Foundation"
+      },
+      "ko": {
+        "label": "AI 서울테크 대학원 장학금",
+        "date": "2025년 11월",
+        "detail": "서울장학재단"
+      },
+      "logo": "scholarship.png"
+    },
+    {
+      "en": {
+        "label": "BK21 Fellowship",
+        "date": "Dec 2024 and Dec 2023",
+        "detail": "Big Data Analytics System, Education & Research"
+      },
+      "ko": {
+        "label": "BK21 펠로십",
+        "date": "2024년 12월, 2023년 12월",
+        "detail": "Big Data Analytics System, Education & Research"
+      },
+      "logo": "bk21.png",
+      "compact": "2023, 2024"
+    },
+    {
+      "en": {
+        "label": "Student Affairs Special Scholarship, Korea University",
+        "date": "2022 and 2021, both semesters",
+        "detail": ""
+      },
+      "ko": {
+        "label": "고려대학교 학생처 특별장학금",
+        "date": "2021년, 2022년 각 1·2학기",
+        "detail": ""
+      },
+      "logo": "ku.png",
+      "event": "Korea University · Both semesters",
+      "compact": "2021, 2022"
+    },
+    {
+      "en": {
+        "label": "Special Scholarship, Korea University",
+        "date": "Feb 2022, semester 2",
+        "detail": ""
+      },
+      "ko": {
+        "label": "고려대학교 특별장학금",
+        "date": "2022년 2월 (2학기)",
+        "detail": ""
+      },
+      "logo": "ku.png",
+      "compact": "Feb 2022"
+    }
+  ]
+}

@@ -8,12 +8,27 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="expect" href="#music" blocking="render">
-<meta name="description" content="Trombone repertoire and performances by Woojun Lee.">
+<link rel="canonical" href="https://woojunlee.me/music.html">
+<meta name="description" content="Orchestral performances, military band service and concert programs of trombonist Woojun Lee.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Woojun Lee · Trombone">
+<meta property="og:description" content="Orchestral performances, military band service and concert programs of trombonist Woojun Lee.">
+<meta property="og:url" content="https://woojunlee.me/music.html">
+<meta property="og:image" content="https://woojunlee.me/assets/share-music.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Woojun Lee · Trombone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Woojun Lee · Trombone">
+<meta name="twitter:description" content="Orchestral performances, military band service and concert programs of trombonist Woojun Lee.">
+<meta name="twitter:image" content="https://woojunlee.me/assets/share-music.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://woojunlee.me/music.html", "name": "Woojun Lee · Trombone", "mainEntity": {"@type": "Person", "@id": "https://woojunlee.me/#woojun", "name": "Woojun Lee", "alternateName": "이우준", "url": "https://woojunlee.me/", "image": "https://woojunlee.me/assets/woojun.webp", "affiliation": {"@type": "CollegeOrUniversity", "name": "Seoul National University"}, "sameAs": ["https://scholar.google.com/citations?user=pBXlieUAAAAJ", "https://github.com/johnbuzz98", "https://www.linkedin.com/in/woojunlee98/"]}}</script>
 <script src="theme.js"></script>
 <script src="music.js" defer></script>
 <script defer src="analytics.js"></script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="75ae2c60-62f5-481f-af56-7e161f274b45" data-domains="woojunlee.me,www.woojunlee.me" data-exclude-hash="true"></script>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="music.css">
 </head>
 <body id="top">
 <header><div class="wrap">
@@ -60,7 +75,7 @@
   </aside>
 <main>
 <section id="music"><h1>Music</h1>
-<p>I play trombone with the Korea University Orchestra (KUO), the Amateur Orchestra Union (AOU), and Kowoo Orchestra. During my military service, I performed with the Ministry of National Defense Military Band.</p>
+<p>I’ve played trombone since 2008. I perform with the Korea University Orchestra (KUO), the Amateur Orchestra Union (AOU), and Kowoo Orchestra.</p>
 <h2>Featured performances</h2>
   <div class="performances">
     <a href="https://www.youtube.com/watch?v=kepmdc8N-3w&amp;t=3078s" target="_blank" rel="noopener">
@@ -91,8 +106,10 @@
       <button value="aou" aria-pressed="false">AOU</button>
       <button value="kowoo" aria-pressed="false">Kowoo</button>
       <button value="once" aria-pressed="false">ONCE</button>
-      <button value="mnd" aria-pressed="false">Military Band</button>
     </div>
+    <select id="composer" aria-label="Composer">
+      <option value="">All composers</option>
+    </select>
     <label><input type="checkbox"> Recordings only</label>
     <span role="status"></span>
   </div>
@@ -179,16 +196,6 @@
   </ul>
 </details>
 
-  <details class="concert" data-group="mnd">
-  <summary><span class="event"><img src="assets/mnd.svg" width="48" height="48" alt=""><span><small>Sep 2018 – May 2020</small><strong>Ministry of National Defense Military Band</strong><span class="band-role">Trombonist, Wind Band</span></span></span><span class="program-tags"><span>State ceremonies</span><span>Military music festivals</span></span></summary>
-  <ul class="band-highlights">
-    <li>Performed at national ceremonies attended by the President, including the 70th Armed Forces Day, the 100th anniversary of the March 1st Movement, Memorial Day, and Liberation Day.</li>
-    <li>Performed at the ceremony for the repatriation of independence fighters’ remains in Nur-Sultan, Kazakhstan (Apr 2019).</li>
-    <li>Performed at the 2019 ASEAN-Korea Commemorative Summit in Busan.</li>
-    <li>Represented the band at two international military music festivals in Sep 2019: Musikfest der Bundeswehr (Düsseldorf, Germany) and Nationale Taptoe (Rotterdam, Netherlands).</li>
-  </ul>
-</details>
-
   <details class="concert" data-group="kuo">
   <summary><span class="event"><img src="assets/kuo.png" width="48" height="48" alt=""><span><small>Sep 2018</small><strong>Korea University Orchestra · 46th Annual Concert</strong></span></span><span class="program-tags"><span>Prokofiev · Romeo &amp; Juliet Suite</span><span>Tchaikovsky · Romeo &amp; Juliet Overture</span><span>Borodin · Symphony 2</span></span></summary>
   <ul>
@@ -207,6 +214,29 @@
   </ul>
   <a class="recording" href="https://www.youtube.com/watch?v=l0UjKCo7HG4" rel="noopener" target="_blank">Full concert on YouTube ↗</a>
 </details>
+</section>
+<section id="military-band">
+  <h2>Military Band</h2>
+  <div class="event">
+    <img src="assets/mnd.svg" width="48" height="48" alt="">
+    <div>
+      <small>Sep 2018 – May 2020</small>
+      <h3>Ministry of National Defense Military Band</h3>
+      <span class="band-role">Trombonist, Wind Band · Military service</span>
+    </div>
+  </div>
+  <div class="program-tags"><span>State ceremonies</span><span>Military music festivals</span></div>
+  <figure class="band-photo">
+    <a href="assets/military-band.webp" aria-label="View the military band photo at full size">
+      <img src="assets/military-band.webp" width="1441" height="961" loading="lazy" decoding="async" alt="Trombonists in the front rank of the Ministry of National Defense Military Band marching along a tree-lined road.">
+    </a>
+  </figure>
+  <ul class="band-highlights">
+    <li>Performed at national ceremonies attended by the President, including the 70th Armed Forces Day, the 100th anniversary of the March 1st Movement, Memorial Day, and Liberation Day.</li>
+    <li>Performed at the ceremony for the repatriation of independence fighters’ remains in Nur-Sultan, Kazakhstan (Apr 2019).</li>
+    <li>Performed at the 2019 ASEAN-Korea Commemorative Summit in Busan.</li>
+    <li>Represented the band at two international military music festivals in Sep 2019: Musikfest der Bundeswehr (Düsseldorf, Germany) and Nationale Taptoe (Rotterdam, Netherlands).</li>
+  </ul>
 </section>
 <footer><a href="#top">Back to top ↑</a></footer>
 </main>

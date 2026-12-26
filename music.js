@@ -25,8 +25,11 @@ player.addEventListener('close', () => player.querySelector('iframe')?.remove())
 const filters = document.querySelector('#filters');
 const buttons = filters.querySelectorAll('button');
 const recordings = filters.querySelector('input');
+const composer = filters.querySelector('#composer');
 const concerts = document.querySelectorAll('.concert');
+const names = new Set();
 for (const concert of concerts) {
+  for (const credit of concert.querySelectorAll('.composer')) names.add(credit.textContent.trim());
   if (!concert.querySelector('.recording')) continue;
   const badge = document.createElement('span');
   badge.className = 'video-badge';
@@ -35,16 +38,23 @@ for (const concert of concerts) {
   badge.setAttribute('aria-label', badge.title);
   concert.querySelector('small').append(badge);
 }
+for (const name of [...names].sort((a, b) => a.localeCompare(b, 'en'))) {
+  composer.add(new Option(name, name));
+}
+
 function filterConcerts() {
   const group = filters.querySelector('[aria-pressed=true]').value;
   let count = 0;
   for (const concert of concerts) {
-    concert.hidden = (group !== 'all' && concert.dataset.group !== group) ||
-      (recordings.checked && !concert.querySelector('.recording'));
+    const fullRecording = concert.querySelector(':scope > .recording');
+    const matches = [...concert.querySelectorAll('.composer')].some(credit =>
+      (!composer.value || credit.textContent.trim() === composer.value) &&
+      (!recordings.checked || fullRecording || credit.closest('li').querySelector('.recording')));
+    concert.hidden = (group !== 'all' && concert.dataset.group !== group) || !matches;
     if (!concert.hidden) count++;
   }
   filters.querySelector('[role=status]').textContent = count ?
-    count + (count === 1 ? ' program' : ' programs') : 'No recordings for this ensemble.';
+    count + (count === 1 ? ' program' : ' programs') : 'No matching programs.';
 }
 for (const button of buttons) {
   button.addEventListener('click', () => {
@@ -52,6 +62,6 @@ for (const button of buttons) {
     filterConcerts();
   });
 }
-recordings.addEventListener('change', filterConcerts);
+filters.addEventListener('change', filterConcerts);
 filters.hidden = false;
 filterConcerts();

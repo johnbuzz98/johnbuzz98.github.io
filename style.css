@@ -310,3 +310,13 @@ article:target .title-text{background:var(--highlight)}
   .news li{grid-template-columns:68px 1fr;font-size:14px}
   .news time{font-size:12px;padding-top:2px}
 }
+
+.experience img{flex:none}
+[data-theme=dark] .experience img{filter:brightness(0) invert(.93)}
+.archive summary{display:inline-flex;align-items:center;gap:6px;font-size:14px}
+.archive summary::-webkit-details-marker{display:none}
+.archive[open] summary span:first-child,.archive:not([open]) summary span:last-child{display:none}
+.archive summary::after{content:'↓'}
+.archive[open] summary::after{content:'↑'}
+.archive h3{font-size:16px;margin-top:15px}
+.archive ul{margin-top:4px}

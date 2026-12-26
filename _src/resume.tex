@@ -1,0 +1,73 @@
+% Compile with Tectonic or XeLaTeX.
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=18mm,top=16mm,bottom=19mm,footskip=10mm]{geometry}
+\usepackage{xcolor,hyperref}
+\definecolor{accent}{HTML}{2056C4}
+\hypersetup{colorlinks=true,urlcolor=accent,pdftitle={Woojun Lee | Curriculum Vitae},pdfauthor={Woojun Lee}}
+\setlength{\parindent}{0pt}
+\linespread{1.10}
+\raggedright
+\pagestyle{myheadings}
+\makeatletter
+\def\@oddhead{}
+\def\@oddfoot{\small\sffamily\color{accent}Woojun Lee\quad /\quad Curriculum Vitae\hfil Updated @@month@@\qquad \thepage/3}
+\makeatother
+\newcommand{\heading}[1]{\par\addvspace{11pt}{\color{accent}\sffamily\large\bfseries #1\par\vspace{2pt}\hrule}\vspace{6pt}}
+\newcommand{\entry}[2]{\par\addvspace{6pt}\textbf{#1}\hfill{\small #2}\par}
+\newcommand{\paper}[3]{\par\addvspace{5pt}\textbf{#1}\par #2\par{\small\itshape #3\par}}
+\newcommand{\me}{\textbf{Woojun Lee}}
+\newcommand{\corresponding}{\textsuperscript{\textdagger}}
+\newcommand{\equal}{\textsuperscript{*}}
+\newcommand{\project}[5]{%
+  \par\addvspace{17pt}\textbf{#1}\par
+  {\small\itshape #2\hfill #3\par}\vspace{3pt}%
+  {\leftskip=1.3em\noindent\llap{\textbullet\enspace}#4\par
+   \noindent\llap{\textbullet\enspace}#5\par}}
+\begin{document}
+{\sffamily\bfseries\huge Woojun Lee}\par\vspace{5pt}
+{\large Ph.D. Candidate in Industrial Engineering}\par
+DSBA Lab, Seoul National University\par\vspace{5pt}
+\href{https://woojunlee.me}{woojunlee.me}\quad
+\href{mailto:woojun_lee@snu.ac.kr}{woojun\_lee@snu.ac.kr}\quad
+\href{https://scholar.google.com/citations?user=pBXlieUAAAAJ}{Google Scholar}\quad
+\href{https://www.linkedin.com/in/woojunlee98/}{LinkedIn}\quad
+\href{https://github.com/johnbuzz98}{GitHub}
+
+\heading{Research Interests}
+Computer vision, anomaly detection, diffusion models, vision–language models, and vision–language–action (VLA) models
+
+\heading{Education}
+@@education@@
+
+\heading{Publications}
+@@papers@@
+\par\vspace{6pt}{\small\color{black!65}* Equal contribution \qquad \textdagger\ Corresponding author\par}
+
+\newpage
+\heading{Research Projects}
+@@projects@@
+
+\newpage
+\linespread{0.93}\selectfont
+\heading{Work Experience}
+@@experience@@
+Helped incorporate the company and built the initial backend for peer-to-peer electricity trading. The team was selected for Korea’s Early-Stage Startup Package.
+
+\heading{Presentations}
+\paper{State-Space Dynamics for Temporal Diffusion Models}
+{\me, \href{https://uye01.github.io/}{Hankyeol Kim}, Pilsung Kang\corresponding}{KDMS Summer Conference, Splas Resom, Aug 24--26, 2026}
+\paper{Zero-Shot Anomaly Detection with LLM-Generated Text Descriptions}
+{Junyeong Son, \me, Pilsung Kang}{KDMS Summer Conference, Aug 2025}
+\paper{Caption Quality Improvement through CLIP and Consensus Score-based Caption Re-ranking}
+{\me\equal, Kiyoon Jeong\equal, Woongchan Nam, Minjeong Ma, Pilsung Kang}{KDMS Summer Conference, Aug 2025}
+\paper{Memory Bank-Guided Diffusion Model for Lightweight Anomaly Detection}
+{\me, Pilsung Kang}{KORAS, Jun 2025}
+Presented a memory bank-guided diffusion model for industrial anomaly detection and demonstrated how a lightweight architecture maintained detection accuracy.\par
+\paper{Image Anomaly Detection Using Lightweight Diffusion Models}
+{\me\equal, Pilsung Kang}{KIIE, Nov 2024}
+\paper{New Frontiers for Zero-Shot Image Captioning Evaluation Winners Talk}
+{Kiyoon Jeong\equal, \me\equal, Woongchan Nam, Minjeong Ma, Pilsung Kang}{NICE Workshop at CVPR, Jun 2024}
+
+\heading{Awards}
+@@awards@@
+\end{document}
