@@ -11,6 +11,7 @@
 <meta name="description" content="Woojun Lee, Ph.D. candidate at Seoul National University. Research on anomaly detection and diffusion models.">
 <script src="titles.js" defer></script>
 <script src="citations.js" defer></script>
+<script src="publications.js" defer></script>
 <script src="theme.js"></script>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -81,11 +82,13 @@
 <section id="publications">
   <div class="heading"><h2>Publications</h2><small>* Equal contribution &nbsp; † Corresponding author</small></div>
 
+  <div id="filters" role="group" aria-label="Filter publications" hidden></div>
+  <div id="paper-list">
   <h3 class="publication-group">Published &amp; accepted</h3>
   <article id="dssd" data-cite="lee2027dssd">
     <div><span class="venue">ICLR 2027</span> <span class="topics"><span>Diffusion</span><span>Spatiotemporal Prediction</span></span>
       <h4 class="paper-title diffuse"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e8f0ff;color:#305cc9" fill="#74acfa"><path d="M15 61Q32 30 50 55T85 47M15 46Q32 15 50 40T85 32M15 76Q32 45 50 70T85 62" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><circle cx="75" cy="21" r="7"/></svg><span class="title-text">Dynamical State-Space Diffusion for Spatiotemporal Prediction</span></h4>
-      <p class="authors"><strong>Woojun Lee*</strong>, Hankyeol Kim*, Pilsung Kang<sup>†</sup></p>
+      <p class="authors"><strong>Woojun Lee*</strong>, <a href="https://uye01.github.io/">Hankyeol Kim</a>*, Pilsung Kang<sup>†</sup></p>
       <p class="tldr"><strong>TL;DR</strong> DSSD learns how noise correlates across frames using just 18 additional parameters.</p>
       <div class="links"><a href="https://arxiv.org/abs/2611.06652">Paper ↗</a><a href="https://dsba-lab.github.io/DSSD/">Project ↗</a><a href="https://github.com/DSBA-Lab/DSSD">Code ↗</a></div>
     </div>
@@ -100,7 +103,7 @@
     </div>
   </article>
 
-  <article data-cite="lee2026memory">
+  <article id="memory" data-cite="lee2026memory">
     <div><span class="venue">Applied Soft Computing · 2026</span> <span class="topics"><span>Anomaly Detection</span><span>Diffusion</span></span>
       <h4 class="paper-title recall"><svg class="symbol" aria-hidden="true" viewBox="0 0 100 100" style="background:#e4f3ff;color:#126795" fill="#54b3e0"><path d="M14 61L50 43L86 61L50 81Z" fill="currentColor"/><path d="M14 47L50 29L86 47L50 67Z" stroke="white" stroke-width="3"/><path d="M14 33L50 15L86 33L50 53Z" fill="currentColor" stroke="white" stroke-width="3"/><circle cx="50" cy="34" r="7" fill="white"/></svg><span class="title-text">Memory Bank-Guided Diffusion Model for Lightweight Anomaly Detection</span></h4>
       <p class="authors"><strong>Woojun Lee</strong>, Pilsung Kang<sup>†</sup></p>
@@ -131,7 +134,7 @@
   <article id="wsp4vla" data-cite="kim2026wsp4vla">
     <div><span class="venue">Preprint · 2026</span> <span class="topics"><span>Vision–Language–Action</span><span>Robot Learning</span></span>
       <h4 class="paper-title transfer"><svg class="symbol" aria-hidden="true" viewBox="0 0 32 32" style="background:#daf5ec;color:#116a60" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M16 3v6M6 9h20v5H6zM8 14v7l4 3m12-10v7l-4 3"/><rect x="12" y="18" width="8" height="10" rx="1" fill="#ffbd49" stroke-width="1.5"/></svg><span class="title-text">WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models</span></h4>
-      <p class="authors">Hankyeol Kim, Jinwoo Park, <strong>Woojun Lee</strong>, Jaeik Park, Pilsung Kang<sup>†</sup></p>
+      <p class="authors"><a href="https://uye01.github.io/">Hankyeol Kim</a>, Jinwoo Park, <strong>Woojun Lee</strong>, Jaeik Park, Pilsung Kang<sup>†</sup></p>
       <p class="tldr"><strong>TL;DR</strong> A shared weight update improved robot performance on tasks held out from calibration in seven of eight settings with altered images, but hurt performance on clean images in three of those seven.</p>
       <div class="links"><a href="https://arxiv.org/abs/2612.41035">Paper ↗</a><a href="https://dsba-lab.github.io/WSP4VLA/">Project ↗</a><a href="https://github.com/DSBA-Lab/WSP4VLA">Code ↗</a></div>
     </div>
@@ -162,6 +165,7 @@
       <p class="tldr"><strong>TL;DR</strong> RealSynth trains 3D detectors to locate defects by blending patches from similar RGB images and deforming the depth surface in the same regions.</p>
     </div>
   </article>
+  </div>
 </section>
 <section id="projects"><h2>Selected projects</h2>
   <div class="row"><img class="partner" src="assets/motir.png" alt="Ministry of Trade, Industry and Resources"><div><h3>Thermal process monitoring (TP-MFM)</h3><small>Sep 2026–present</small><p><strong>Project manager.</strong> Leading SNU’s work on detecting anomalies in thermal images and sensor data by combining manufacturing foundation models with the physics of heat transfer.</p></div></div>
